@@ -1,0 +1,5 @@
+crewai
+pydantic
+pydantic-settings
+requests
+pytest
