@@ -112,8 +112,13 @@ def render_session_results(session: DebateSession) -> None:
         f"Modelo base: `{session.config.debater_a_model}`"
     )
 
-    tab_eval, tab_debate, tab_critics = st.tabs(
-        ["Avaliação Final", "Arena do Debate", f"Análise Crítica ({len(session.critiques)})"]
+    tab_eval, tab_debate, tab_critics, tab_nlp = st.tabs(
+        [
+            "Avaliação Final",
+            "Arena do Debate",
+            f"Análise Crítica ({len(session.critiques)})",
+            "Métricas de PLN",
+        ]
     )
 
     # --- Separador 1: Avaliação do Juiz ---
@@ -180,20 +185,22 @@ def render_session_results(session: DebateSession) -> None:
                     st.markdown(f"- {item}")
                 st.caption(ev.score_justifications.get("Debater B", ""))
 
-            if ev.weaknesses or ev.contradictions:
+            weaknesses = [w for w in ev.weaknesses if w.strip()]
+            contradictions = [ct for ct in ev.contradictions if ct.strip()]
+            if weaknesses or contradictions:
                 st.divider()
                 w_col, ct_col = st.columns(2)
                 with w_col:
                     st.markdown("#### Fragilidades Identificadas")
-                    if ev.weaknesses:
-                        for w in ev.weaknesses:
+                    if weaknesses:
+                        for w in weaknesses:
                             st.markdown(f"- {w}")
                     else:
                         st.caption("Sem fragilidades registadas.")
                 with ct_col:
                     st.markdown("#### Contradições Relevantes")
-                    if ev.contradictions:
-                        for ct in ev.contradictions:
+                    if contradictions:
+                        for ct in contradictions:
                             st.markdown(f"- {ct}")
                     else:
                         st.caption("Nenhuma contradição explícita detetada.")
@@ -225,3 +232,43 @@ def render_session_results(session: DebateSession) -> None:
         else:
             for critique in session.critiques:
                 render_critique_card(critique)
+
+    # --- Separador 4: Métricas de PLN (Embeddings) ---
+    with tab_nlp:
+        sem = session.semantic_analysis
+        if sem is None:
+            st.info("Esta sessão não contém análise semântica (debate anterior à Fase 7).")
+        else:
+            st.caption(
+                f"Modelo de embeddings: `{sem.embedding_model}` · "
+                f"Limiar de repetição (cosseno): `{sem.repetition_threshold}`"
+            )
+
+            col_g1, col_g2 = st.columns(2)
+            with col_g1:
+                st.metric("Diversidade Semântica Global", f"{sem.global_diversity:.2f}")
+            with col_g2:
+                st.metric("Alertas de Repetição Detetados", len(sem.repetitions))
+
+            st.divider()
+            st.markdown("#### Métricas por Agente")
+            a_cols = st.columns(len(sem.agent_stats)) if sem.agent_stats else []
+            for col, (agent_name, stats) in zip(a_cols, sem.agent_stats.items()):
+                with col:
+                    st.markdown(f"**{agent_name}**")
+                    st.metric("Diversidade Argumentativa", f"{stats.diversity_score:.2f}")
+                    st.metric("Similaridade entre Rondas", f"{stats.avg_consecutive_similarity:.2f}")
+                    st.metric("Alinhamento com o Adversário", f"{stats.avg_opponent_alignment:.2f}")
+                    st.caption(f"Repetições sinalizadas: **{stats.repetition_count}**")
+
+            st.divider()
+            st.markdown("#### Deteção de Repetições entre Rondas")
+            if not sem.repetitions:
+                st.success("Nenhuma repetição excessiva detetada acima do limiar definido.")
+            else:
+                for rep in sem.repetitions:
+                    st.warning(
+                        f"**{rep.agent}** — Ronda {rep.round_a} → Ronda {rep.round_b}: "
+                        f"similaridade de cosseno **{rep.similarity:.2f}** "
+                        f"(≥ {sem.repetition_threshold})"
+                    )

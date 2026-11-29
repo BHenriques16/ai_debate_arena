@@ -15,6 +15,7 @@ from app.models.schemas import (
     DebateSession,
     Evaluation,
 )
+from app.nlp.semantic_analyzer import SemanticAnalyzer
 from app.services.history_service import HistoryService
 from app.services.llm_service import get_crewai_llm
 from app.tasks.factory import (
@@ -29,15 +30,17 @@ ProgressCallback = Callable[[str, object], None]
 
 
 class DebateService:
-    """Orquestra a execução multi-ronda de debates, análise crítica, avaliação e persistência."""
+    """Orquestra a execução multi-ronda de debates, análise crítica, avaliação, PLN e persistência."""
 
     def __init__(
         self,
         history_service: HistoryService | None = None,
         task_runner: Callable = run_validated_task,
+        semantic_analyzer: SemanticAnalyzer | None = None,
     ) -> None:
         self.history_service = history_service or HistoryService()
         self.task_runner = task_runner
+        self.semantic_analyzer = semantic_analyzer or SemanticAnalyzer()
 
     def run_debate(
         self,
@@ -45,7 +48,7 @@ class DebateService:
         on_event: ProgressCallback | None = None,
         save_to_disk: bool = True,
     ) -> DebateSession:
-        """Executa o fluxo completo: Abertura -> Rondas (+ Crítico) -> Juiz -> Persistência."""
+        """Executa o fluxo completo: Abertura -> Rondas (+ Crítico) -> Juiz -> PLN -> Persistência."""
         if config.num_rounds > settings.max_rounds:
             raise ValueError(
                 f"Número de rondas ({config.num_rounds}) excede o limite máximo ({settings.max_rounds})."
@@ -180,6 +183,12 @@ class DebateService:
             session.evaluation = evaluation
             if on_event:
                 on_event("Avaliação Final — Juiz concluído", evaluation)
+
+        # Análise Semântica (PLN — Embeddings)
+        semantic_analysis = self.semantic_analyzer.analyze(session.arguments)
+        session.semantic_analysis = semantic_analysis
+        if on_event:
+            on_event("Análise Semântica (PLN) concluída", semantic_analysis)
 
         elapsed = round(time.perf_counter() - start_time, 2)
         session.metrics = DebateMetrics(duration_seconds=elapsed, llm_calls=llm_calls)

@@ -3,3 +3,6 @@ pydantic
 pydantic-settings
 requests
 pytest
+streamlit
+sentence-transformers 
+scikit-learn
