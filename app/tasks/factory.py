@@ -63,6 +63,13 @@ EVALUATION_JSON_TEMPLATE = """{
   "confidence_explanation": "<explicação do grau de confiança e eventuais limitações>"
 }"""
 
+SCORE_RUBRIC_PROMPT = """Escala obrigatória de avaliação (1 a 5, números inteiros):
+- 1 (Muito Fraco): Incoerente, fora do tema, contradiz a própria posição ou ignora completamente o adversário.
+- 2 (Insuficiente): Argumentos vagos, falácias graves, afirmações sem suporte ou resposta evasiva ao adversário.
+- 3 (Adequado): Posição clara e relevante, mas com repetição de exemplos entre rondas, generalizações ou falta de fontes verificáveis.
+- 4 (Bom): Argumentação sólida, coerente e com resposta direta ao adversário; apenas fragilidades menores.
+- 5 (Excelente): Rigor lógico exemplar, argumentos progressivos sem repetições, refutação direta e fundamentação forte."""
+
 
 def _position_instruction(position: Position) -> str:
     if position == "favor":
@@ -243,14 +250,22 @@ def create_judge_task(
         "Posições: Debater A defende A FAVOR; Debater B defende CONTRA.\n\n"
         f"Histórico completo do debate:\n{transcript}\n\n"
         f"Relatório do Analista Crítico:\n{critiques_block}\n\n"
-        "Instruções de avaliação final:\n"
-        "1. Avalia Debater A e Debater B de 1 a 5 (números inteiros) em cada critério:\n"
-        "   clarity, coherence, relevance, responsiveness, support.\n"
-        "2. NÃO favoreças um agente apenas por ter escrito mais texto.\n"
-        "3. Considera as contradições e fragilidades detetadas.\n"
-        "4. Apresenta os argumentos mais fortes de cada lado, fragilidades, contradições, "
-        "pontos de concordância e discordância, veredicto final, justificação e grau de confiança "
-        "('low', 'medium' ou 'high') com explicação.\n\n"
+        f"{SCORE_RUBRIC_PROMPT}\n\n"
+        "Instruções rigorosas de avaliação final:\n"
+        "1. Avalia Debater A e Debater B de 1 a 5 (inteiros) em cada critério: "
+        "clarity, coherence, relevance, responsiveness, support — usando estritamente a escala acima.\n"
+        "2. OBRIGATÓRIO — Diferenciação: Compara diretamente Debater A contra Debater B em cada critério. "
+        "NÃO atribuas pontuações idênticas nos 5 critérios nem escrevas justificações iguais ou copiadas. "
+        "Em pelo menos 2 critérios tens de identificar quem teve desempenho superior, mesmo que por 1 ponto.\n"
+        "3. Penaliza explicitamente (nota <= 3 em coherence/support) se um agente repetir os mesmos "
+        "exemplos entre rondas ou apresentar estatísticas sem fonte verificável.\n"
+        "4. Verifica cuidadosamente quem disse cada argumento antes de preencher 'strongest_arguments' "
+        "(nunca atribuas um argumento do Debater B ao Debater A ou vice-versa).\n"
+        "5. O 'verdict' deve avaliar QUEM DEBATEU MELHOR (ou declarar empate técnico justificado) "
+        "com base nas pontuações e na qualidade argumentativa — NÃO tomes partido pessoal sobre o tema.\n"
+        "6. NÃO favoreças um agente apenas por ter escrito mais texto.\n"
+        "7. Apresenta fragilidades, contradições, pontos de concordância e discordância, "
+        "justificação detalhada e grau de confiança ('low', 'medium' ou 'high') com explicação.\n\n"
         "REGRAS DE FORMATO:\n"
         "- Responde EXCLUSIVAMENTE em JSON válido, sem texto antes ou depois.\n"
         "- Usa português.\n"

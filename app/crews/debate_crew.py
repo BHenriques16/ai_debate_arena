@@ -37,11 +37,13 @@ def run_validated_task(
                 break
 
             repair_prompt = (
-                "A tua resposta anterior não cumpriu o formato JSON exigido.\n"
-                f"Erro detetado: {exc}\n\n"
-                f"Resposta anterior:\n{raw_output}\n\n"
-                "Corrige a resposta e devolve EXCLUSIVAMENTE o objeto JSON válido, "
-                "sem explicações adicionais."
+                "A tua resposta anterior falhou na validação do JSON obrigatório.\n"
+                f"Erro detetado:\n{exc}\n\n"
+                f"Contexto original da tarefa:\n{task.description}\n\n"
+                f"Resposta anterior (incompleta ou inválida):\n{raw_output}\n\n"
+                "Corrige TODOS os campos em falta ou vazios (não deixes listas vazias [] nem "
+                "strings vazias \"\" nos campos obrigatórios) com argumentos reais em português "
+                "sobre o tema. Devolve EXCLUSIVAMENTE o objeto JSON válido."
             )
             raw_output = llm.call(repair_prompt)
 

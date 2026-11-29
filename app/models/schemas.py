@@ -71,11 +71,10 @@ class Evaluation(BaseModel):
     contradictions: list[str] = Field(default_factory=list)
     points_of_agreement: list[str] = Field(default_factory=list)
     points_of_disagreement: list[str] = Field(default_factory=list)
-    verdict: str = Field(..., min_length=10)
-    justification: str = Field(..., min_length=20)
+    verdict: str = Field(..., min_length=3)
+    justification: str = Field(..., min_length=10)
     confidence: ConfidenceLevel
-    confidence_explanation: str = Field(..., min_length=10)
-
+    confidence_explanation: str = Field(..., min_length=5)
 
 class DebateConfig(BaseModel):
     topic: str = Field(..., min_length=5, description="Tema ou afirmação em debate.")
