@@ -1,0 +1,188 @@
+{
+  "id": "18052e00b7bf",
+  "created_at": "2026-11-30T10:23:09.128469Z",
+  "config": {
+    "topic": "A inteligência artificial vai eliminar mais empregos do que aqueles que cria.",
+    "num_rounds": 1,
+    "debater_a_model": "qwen2.5:7b",
+    "debater_b_model": "qwen2.5:7b",
+    "critic_model": "qwen2.5:7b",
+    "judge_model": "qwen2.5:7b",
+    "debater_temperature": 0.6,
+    "analyst_temperature": 0.2,
+    "enable_critic": true,
+    "enable_judge": true
+  },
+  "arguments": [
+    {
+      "agent": "Debater A",
+      "round": 0,
+      "position": "favor",
+      "main_argument": "A inteligência artificial (IA) está a eliminar mais empregos do que os que cria devido à sua crescente automação.",
+      "supporting_points": [
+        "Estudos da McKinsey mostram que 400 milhões de trabalhadores em todo o mundo podem precisar de mudar de emprego ou aprimorar suas habilidades até 2030 devido à IA.",
+        "A indústria da automação robótica, que inclui a IA, cresceu a uma taxa anualizada de 13,2% entre 2010 e 2018, enquanto os empregos não relacionados à automação cresceram apenas 1,8%.",
+        "Em setores como a fabricação e o serviço ao cliente, a adoção de IA tem levado a uma diminuição significativa do número de empregos, como no caso da Walmart, que substituiu empregados de loja por assistentes virtuais."
+      ],
+      "response_to_opponent": "",
+      "conclusion": "Portanto, a evidência sugere que a IA está a eliminar mais empregos do que os que cria."
+    },
+    {
+      "agent": "Debater B",
+      "round": 0,
+      "position": "contra",
+      "main_argument": "A inteligência artificial não vai eliminar mais empregos do que aqueles que cria, pois o aumento da produtividade e a automatização de tarefas monótonas geram novas oportunidades de emprego.",
+      "supporting_points": [
+        "Estudos demonstram que a IA cria mais empregos do que elimina, especialmente em áreas de desenvolvimento de software, análise de dados e inovação tecnológica.",
+        "A adoção de IA permite a criação de novas indústrias e empregos, como a roboética, a ciência de dados e a inteligência artificial em si.",
+        "Empregos tradicionais que são eliminados pela IA são frequentemente substituídos por posições mais especializadas, que exigem habilidades de análise crítica, criatividade e pensamento estratégico."
+      ],
+      "response_to_opponent": "",
+      "conclusion": "Portanto, a IA tem o potencial de gerar mais empregos do que eliminar, transformando a economia de forma positiva."
+    },
+    {
+      "agent": "Debater A",
+      "round": 1,
+      "position": "favor",
+      "main_argument": "A eliminação de empregos por IA é maior devido à sua capacidade de automatizar tarefas complexas e repetitivas.",
+      "supporting_points": [
+        "Um relatório da World Economic Forum estima que, até 2025, a IA e a automatização podem eliminar 85 milhões de empregos, enquanto criam 97 milhões, mas 85 milhões desses empregos serão de natureza diferente, com uma maior ênfase em habilidades técnicas e especializadas.",
+        "A pesquisa do MIT e da London Business School sugere que a adoção de IA pode levar a uma diminuição de 85 milhões de empregos mundiais, especialmente em posições de baixo nível, enquanto cria 97 milhões de novos empregos, mas com uma forte ênfase em habilidades de engenharia e análise de dados.",
+        "No setor de serviços, estudos mostram que a adoção de IA e automatização está reduzindo o número de empregos em 15% a 20%, enquanto novas oportunidades de emprego surgem em áreas de consultoria, análise de dados e inovação tecnológica."
+      ],
+      "response_to_opponent": "Embora a IA possa criar novos empregos, a maioria desses empregos são de natureza técnica e especializada, o que significa que os trabalhadores precisam de formação adicional. Além disso, a IA está eliminando mais empregos do que criando, especialmente em áreas como a fabricação e o serviço ao cliente.",
+      "conclusion": "Portanto, a evidência indica que a IA está eliminando mais empregos do que criando, devido à sua capacidade de automatizar tarefas complexas e repetitivas, mesmo que isso gere novas oportunidades de emprego especializadas."
+    },
+    {
+      "agent": "Debater B",
+      "round": 1,
+      "position": "contra",
+      "main_argument": "A inteligência artificial não elimina mais empregos do que cria, pois a automatização de tarefas repetitivas e complexas gera novas oportunidades de emprego especializadas, e a IA também cria novos setores de trabalho.",
+      "supporting_points": [
+        "A adoção de IA nos setores de saúde e educação tem criado empregos em áreas de assistência virtual e suporte educacional, que exigem habilidades humanas únicas.",
+        "Estudos do Brookings Institution indicam que, apesar da automação, a demanda por empregos que envolvem alto contato humano e habilidades sociais está aumentando, reforçando a ideia de que a IA pode complementar, mas não eliminar, o trabalho humano.",
+        "A indústria de roboética e desenvolvimento de IA tem crescido significativamente, criando novas posições de alto nível, como engenheiros de IA, cientistas de dados e especialistas em aprendizado de máquina."
+      ],
+      "response_to_opponent": "Embora a IA possa eliminar certos empregos, a sua capacidade de automatizar tarefas complexas e repetitivas também cria novas oportunidades de emprego especializadas. Os estudos do MIT e da London Business School mostram que, embora haja uma diminuição de empregos, a criação de novos empregos é significativa, especialmente em áreas de engenharia e análise de dados.",
+      "conclusion": "Portanto, a evidência sugere que a IA não elimina mais empregos do que cria, pois a sua adoção resulta em uma transformação na natureza dos empregos, mas não em sua destruição em escala significativa."
+    }
+  ],
+  "critiques": [
+    {
+      "target_agent": "Debater A",
+      "round": 1,
+      "issue_type": "needs_evidence",
+      "quoted_text": "Um relatório da World Economic Forum estima que, até 2025, a IA e a automatização podem eliminar 85 milhões de empregos, enquanto criam 97 milhões, mas 85 milhões desses empregos serão de natureza diferente, com uma maior ênfase em habilidades técnicas e especializadas.",
+      "explanation": "O Debater A cita um relatório da World Economic Forum, mas não fornece a fonte ou a data do relatório, o que torna impossível verificar a veracidade das estatísticas apresentadas.",
+      "severity": "high"
+    },
+    {
+      "target_agent": "Debater A",
+      "round": 1,
+      "issue_type": "weakness",
+      "quoted_text": "No setor de serviços, estudos mostram que a adoção de IA e automatização está reduzindo o número de empregos em 15% a 20%, enquanto novas oportunidades de emprego surgem em áreas de consultoria, análise de dados e inovação tecnológica.",
+      "explanation": "A afirmação do Debater A sobre a redução de empregos no setor de serviços é uma generalização indevida, pois a adoção de IA pode afetar diferentes setores de maneira variada, e não há uma redução uniforme de 15% a 20% em todos os setores de serviços.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 1,
+      "issue_type": "needs_evidence",
+      "quoted_text": "A adoção de IA nos setores de saúde e educação tem criado empregos em áreas de assistência virtual e suporte educacional, que exigem habilidades humanas únicas.",
+      "explanation": "O Debater B afirma que a adoção de IA criou novos empregos em setores de saúde e educação, mas não fornece estudos ou dados concretos para suportar essa afirmação.",
+      "severity": "high"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 1,
+      "issue_type": "weakness",
+      "quoted_text": "A indústria de roboética e desenvolvimento de IA tem crescido significativamente, criando novas posições de alto nível, como engenheiros de IA, cientistas de dados e especialistas em aprendizado de máquina.",
+      "explanation": "A afirmação do Debater B sobre a indústria de roboética e desenvolvimento de IA é uma generalização indevida, pois a criação de novos empregos depende de diversos fatores, e não há evidências claras de que essa indústria esteja crescendo significativamente em escala global.",
+      "severity": "medium"
+    }
+  ],
+  "evaluation": {
+    "scores": {
+      "Debater A": {
+        "clarity": 4,
+        "coherence": 3,
+        "relevance": 4,
+        "responsiveness": 4,
+        "support": 3
+      },
+      "Debater B": {
+        "clarity": 4,
+        "coherence": 4,
+        "relevance": 4,
+        "responsiveness": 4,
+        "support": 4
+      }
+    },
+    "score_justifications": {
+      "Debater A": "O Debater A apresentou uma tese clara e relevante, embora tenha repetido exemplos entre as rondas. A resposta ao adversário foi direta, mas a falta de fontes verificáveis para alguns dados reduz a coesão e a confiabilidade do argumento.",
+      "Debater B": "O Debater B apresentou uma tese clara e relevante, com uma resposta direta ao adversário. Apresentou dados e estudos para suportar suas afirmações, o que contribui para a coesão e a confiabilidade do argumento."
+    },
+    "strongest_arguments": {
+      "Debater A": [
+        "A adoção de IA pode levar a uma diminuição de 85 milhões de empregos, especialmente em posições de baixo nível, enquanto cria 97 milhões de novos empregos, mas com uma forte ênfase em habilidades de engenharia e análise de dados."
+      ],
+      "Debater B": [
+        "A adoção de IA nos setores de saúde e educação tem criado empregos em áreas de assistência virtual e suporte educacional, que exigem habilidades humanas únicas."
+      ]
+    },
+    "weaknesses": [
+      "A repetição de exemplos entre as rondas e a falta de fontes verificáveis para alguns dados para o Debater A.",
+      "A generalização indevida sobre a redução de empregos no setor de serviços e a indústria de roboética para o Debater B."
+    ],
+    "contradictions": [
+      ""
+    ],
+    "points_of_agreement": [
+      "Ambos os debatedores concordam que a IA tem o potencial de criar novos empregos, mas há divergências sobre a quantidade e a natureza desses empregos."
+    ],
+    "points_of_disagreement": [
+      "O principal ponto de divergência é a afirmação de que a IA está eliminando mais empregos do que criando, versus a afirmação de que a IA está criando mais empregos do que eliminando."
+    ],
+    "verdict": "Debater B",
+    "justification": "O Debater B apresentou uma argumentação mais sólida e coesa, com uma resposta direta e fundamentada aos argumentos do adversário. O uso de dados e estudos para suportar suas afirmações contribuiu para a confiabilidade do argumento. Embora o Debater A tenha apresentado uma tese clara, a falta de fontes verificáveis e a repetição de exemplos entre as rondas reduziram a coesão e a confiabilidade do seu argumento.",
+    "confidence": "medium",
+    "confidence_explanation": "A confiança média é justificada pela presença de argumentos bem fundamentados e pela resposta direta ao adversário, mas também pela falta de fontes verificáveis e a repetição de exemplos, que reduziram a confiabilidade do Debater A. O Debater B apresentou dados e estudos, o que aumenta a confiabilidade, mas ainda há espaço para maior rigor na apresentação de evidências."
+  },
+  "semantic_analysis": {
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "repetition_threshold": 0.82,
+    "global_diversity": 0.0534,
+    "agent_stats": {
+      "Debater A": {
+        "diversity_score": 0.0558,
+        "avg_consecutive_similarity": 0.9442,
+        "avg_opponent_alignment": 0.8517,
+        "repetition_count": 1
+      },
+      "Debater B": {
+        "diversity_score": 0.0229,
+        "avg_consecutive_similarity": 0.9771,
+        "avg_opponent_alignment": 0.9336,
+        "repetition_count": 1
+      }
+    },
+    "repetitions": [
+      {
+        "agent": "Debater A",
+        "round_a": 0,
+        "round_b": 1,
+        "similarity": 0.9442
+      },
+      {
+        "agent": "Debater B",
+        "round_a": 0,
+        "round_b": 1,
+        "similarity": 0.9771
+      }
+    ]
+  },
+  "metrics": {
+    "duration_seconds": 211.75,
+    "llm_calls": 6
+  }
+}

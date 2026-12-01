@@ -15,7 +15,6 @@ def run_validated_task(
     llm: LLM,
     max_retries: int | None = None,
 ) -> T:
-    """Executa uma tarefa CrewAI e valida a saída contra um modelo Pydantic."""
     retries = max_retries if max_retries is not None else settings.max_json_retries
 
     crew = Crew(

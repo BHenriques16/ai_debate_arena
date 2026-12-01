@@ -4,7 +4,6 @@ from config.settings import settings
 
 
 class HistoryService:
-    """Gere a persistência de sessões de debate em ficheiros JSON."""
 
     def __init__(self, debates_dir: Path | None = None) -> None:
         self.debates_dir = debates_dir or settings.debates_dir

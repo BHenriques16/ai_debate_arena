@@ -11,7 +11,6 @@ class JSONParsingError(ValueError):
 
 
 def extract_json_block(raw_text: str) -> str:
-    """Extrai o primeiro objeto JSON válido de uma resposta textual do LLM."""
     text = raw_text.strip()
 
     # 1. Tenta extrair de bloco ```json ... ``` ou ``` ... ```
@@ -29,7 +28,6 @@ def extract_json_block(raw_text: str) -> str:
 
 
 def parse_and_validate(raw_text: str, model_cls: type[T]) -> T:
-    """Extrai JSON do texto bruto e valida contra o modelo Pydantic fornecido."""
     json_str = extract_json_block(raw_text)
     try:
         data = json.loads(json_str)

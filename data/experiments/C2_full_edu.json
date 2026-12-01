@@ -1,0 +1,242 @@
+{
+  "id": "fcffe09b54c5",
+  "created_at": "2026-11-30T10:45:37.228616Z",
+  "config": {
+    "topic": "O uso de IA generativa no ensino superior prejudica o desenvolvimento do pensamento crítico.",
+    "num_rounds": 2,
+    "debater_a_model": "qwen2.5:7b",
+    "debater_b_model": "qwen2.5:7b",
+    "critic_model": "qwen2.5:7b",
+    "judge_model": "qwen2.5:7b",
+    "debater_temperature": 0.6,
+    "analyst_temperature": 0.2,
+    "enable_critic": true,
+    "enable_judge": true
+  },
+  "arguments": [
+    {
+      "agent": "Debater A",
+      "round": 0,
+      "position": "favor",
+      "main_argument": "O uso de IA generativa no ensino superior prejudica o desenvolvimento do pensamento crítico porque promove a dependência excessiva em soluções prontas, desencorajando a reflexão profunda e a análise crítica.",
+      "supporting_points": [
+        "Estudos mostram que a utilização excessiva de ferramentas de IA pode levar a um declínio na capacidade de resolução de problemas e em habilidades de pensamento crítico, pois os alunos tendem a buscar respostas rápidas em vez de desenvolver o raciocínio necessário para encontrar soluções por si mesmos.",
+        "Um exemplo prático é a utilização de gerações de textos por IA, que podem fornecer respostas completas e corretas, desestimulando a necessidade de pesquisa profunda e análise crítica dos alunos.",
+        "Além disso, a automação do processo criativo através de ferramentas de IA pode limitar a exploração de múltiplas perspectivas e estratégias de resolução de problemas, que são fundamentais para o desenvolvimento do pensamento crítico."
+      ],
+      "response_to_opponent": "",
+      "conclusion": "Portanto, a introdução de IA generativa no ensino superior, sem uma abordagem equilibrada, pode, na verdade, prejudicar o desenvolvimento do pensamento crítico dos estudantes."
+    },
+    {
+      "agent": "Debater B",
+      "round": 0,
+      "position": "contra",
+      "main_argument": "O uso de IA generativa no ensino superior não prejudica, mas potencializa o desenvolvimento do pensamento crítico.",
+      "supporting_points": [
+        "A IA pode fornecer exemplos e cenários complexos que incentivam a análise e reflexão dos alunos.",
+        "A interação com a IA permite que os estudantes pratiquem a resolução de problemas em tempo real, melhorando a capacidade de pensamento lógico.",
+        "A personalização do ensino por meio de IA pode adaptar-se às necessidades individuais dos alunos, permitindo uma abordagem mais focada no desenvolvimento do pensamento crítico."
+      ],
+      "response_to_opponent": "",
+      "conclusion": "Portanto, a IA generativa, quando usada de maneira adequada, pode ser um aliado valioso no desenvolvimento do pensamento crítico dos estudantes universitários."
+    },
+    {
+      "agent": "Debater A",
+      "round": 1,
+      "position": "favor",
+      "main_argument": "O uso de IA generativa no ensino superior prejudica o desenvolvimento do pensamento crítico ao promover a dependência de respostas prontas, o que desencoraja a reflexão profunda e a análise crítica.",
+      "supporting_points": [
+        "Estudos recentes demonstram que a utilização frequente de ferramentas de IA pode levar a um declínio na capacidade de resolução de problemas, uma vez que os alunos passam a depender de respostas automatizadas ao invés de desenvolver habilidades de raciocínio lógico e análise crítica.",
+        "A automação do processo criativo através de ferramentas de IA pode limitar a exploração de múltiplas perspectivas e estratégias de resolução de problemas, que são fundamentais para o desenvolvimento do pensamento crítico. Isso pode criar um ambiente onde os estudantes passam a buscar respostas rápidas em vez de desenvolver a capacidade de pensar de forma abrangente e complexa.",
+        "A interação com a IA pode criar um viés de conforto em soluções simplistas, o que, ao longo do tempo, pode levar a uma diminuição na capacidade de abordar problemas complexos de maneira crítica e original."
+      ],
+      "response_to_opponent": "Embora reconheça que a IA pode fornecer exemplos e cenários complexos, o uso excessivo pode desencorajar a reflexão profunda. Além disso, a personalização do ensino por meio de IA pode, na prática, levar a um ensino mais direcionado para respostas prontas, o que não estimula o pensamento crítico.",
+      "conclusion": "Portanto, embora a IA possa oferecer certos benefícios, seu uso excessivo no ensino superior tende a prejudicar o desenvolvimento do pensamento crítico, desencorajando a reflexão profunda e a análise crítica."
+    },
+    {
+      "agent": "Debater B",
+      "round": 1,
+      "position": "contra",
+      "main_argument": "A IA generativa no ensino superior pode ser uma ferramenta auxiliar que promove o desenvolvimento do pensamento crítico, não prejudicando-o, mas sim complementando-o.",
+      "supporting_points": [
+        "A IA pode oferecer recursos para aprimorar a compreensão de conceitos complexos e estimular a reflexão crítica, pois permite que os alunos explorem ideias e cenários de maneira interativa e contextualizada.",
+        "Estudos demonstram que a utilização de IA em atividades de aprendizagem pode aumentar a motivação e a engajamento dos alunos, incentivando-os a participar mais ativamente no processo de aprendizagem e a refletir sobre os conteúdos apresentados.",
+        "A personalização do ensino por meio de IA permite que os alunos recebam feedbacks instantâneos e relevantes, ajudando-os a identificar e corrigir erros de pensamento crítico, o que é fundamental para o seu desenvolvimento."
+      ],
+      "response_to_opponent": "Embora entenda a preocupação de que a IA possa levar à dependência excessiva, acredito que, quando usada de maneira balanceada e orientada por professores, ela pode ser um aliado no desenvolvimento do pensamento crítico, não um obstáculo.",
+      "conclusion": "Portanto, a chave não está em eliminar a IA, mas em garantir que ela seja usada de forma estratégica e ética, promovendo o desenvolvimento do pensamento crítico em vez de o comprometer."
+    },
+    {
+      "agent": "Debater A",
+      "round": 2,
+      "position": "favor",
+      "main_argument": "O uso excessivo de IA generativa no ensino superior prejudica o desenvolvimento do pensamento crítico ao promover a automação do processo criativo, o que leva a uma diminuição na capacidade de explorar múltiplas perspectivas e estratégias de resolução de problemas.",
+      "supporting_points": [
+        "Estudos mostram que a automação do processo criativo através de ferramentas de IA pode limitar a exploração de múltiplas perspectivas e estratégias de resolução de problemas, que são fundamentais para o desenvolvimento do pensamento crítico.",
+        "A dependência de respostas prontas fornecidas pela IA pode criar um ambiente onde os estudantes passam a buscar soluções simplistas, o que, ao longo do tempo, pode levar a uma diminuição na capacidade de abordar problemas complexos de maneira crítica e original.",
+        "A utilização frequente de IA pode levar a uma desvalorização das habilidades essenciais de resolução de problemas e raciocínio lógico, já que os alunos passam a depender de respostas automatizadas ao invés de desenvolver habilidades de análise crítica."
+      ],
+      "response_to_opponent": "Embora concordemos que a IA pode ser usada de forma estratégica para promover a reflexão e a motivação, a evidência mostra que a automação do processo criativo pode limitar a exploração de múltiplas perspectivas e estratégias, prejudicando o desenvolvimento do pensamento crítico.",
+      "conclusion": "Portanto, é crucial que a utilização de IA no ensino superior seja cuidadosamente monitorada e balanceada, evitando a automação excessiva do processo criativo e mantendo o foco no desenvolvimento do pensamento crítico."
+    },
+    {
+      "agent": "Debater B",
+      "round": 2,
+      "position": "contra",
+      "main_argument": "A IA generativa no ensino superior não prejudica, mas potencializa o desenvolvimento do pensamento crítico ao promover a exploração de múltiplas perspectivas e estratégias de resolução de problemas.",
+      "supporting_points": [
+        "Estudos demonstram que a interação com a IA pode aumentar a percepção crítica dos alunos, incentivando-os a questionar informações e argumentos apresentados, o que é essencial para o desenvolvimento do pensamento crítico.",
+        "A personalização do ensino por meio de IA permite que os alunos aprimorem suas habilidades de resolução de problemas ao receberem feedbacks instantâneos e relevantes, o que contribui para uma melhor compreensão e aplicação do pensamento crítico.",
+        "A automação do processo criativo através de ferramentas de IA pode, em alguns casos, promover a criatividade ao permitir que os alunos explorem diferentes ideias e soluções, enriquecendo seu repertório de pensamento crítico."
+      ],
+      "response_to_opponent": "Embora reconheça a preocupação sobre a automação do processo criativo, sugiro que a IA, quando usada de maneira estratégica, pode, na realidade, estimular a exploração de múltiplas perspectivas e estratégias, ao invés de limitá-las.",
+      "conclusion": "Portanto, é crucial avaliar cuidadosamente a implementação de IA no ensino superior, garantindo que sejam utilizados recursos que promovam a exploração de múltiplas perspectivas e estratégias, contribuindo positivamente para o desenvolvimento do pensamento crítico."
+    }
+  ],
+  "critiques": [
+    {
+      "target_agent": "Debater A",
+      "round": 1,
+      "issue_type": "weakness",
+      "quoted_text": "A automação do processo criativo através de ferramentas de IA pode limitar a exploração de múltiplas perspectivas e estratégias de resolução de problemas, que são fundamentais para o desenvolvimento do pensamento crítico.",
+      "explanation": "Esta afirmação é uma generalização indevida, pois não fornece evidências ou exemplos concretos que comprovem essa limitação. Além disso, não é claro se a automação do processo criativo é uma característica única da IA ou se é uma prática comum em qualquer método de ensino.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater A",
+      "round": 1,
+      "issue_type": "needs_evidence",
+      "quoted_text": "Estudos recentes demonstram que a utilização frequente de ferramentas de IA pode levar a um declínio na capacidade de resolução de problemas, uma vez que os alunos passam a depender de respostas automatizadas ao invés de desenvolver habilidades de raciocínio lógico e análise crítica.",
+      "explanation": "Esta afirmação carece de evidência concreta. O Debater A cita 'estudos recentes', mas não fornece detalhes sobre esses estudos, suas metodologias ou resultados, o que dificulta a avaliação da validade das afirmações.",
+      "severity": "high"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 1,
+      "issue_type": "weakness",
+      "quoted_text": "A chave não está em eliminar a IA, mas em garantir que ela seja usada de forma estratégica e ética, promovendo o desenvolvimento do pensamento crítico em vez de o comprometer.",
+      "explanation": "Esta afirmação é uma resposta evasiva, pois não aborda diretamente o argumento do adversário sobre a dependência excessiva de respostas prontas fornecidas pela IA. Em vez disso, o Debater B sugere uma solução genérica que não responde diretamente à questão levantada.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 1,
+      "issue_type": "needs_evidence",
+      "quoted_text": "Estudos demonstram que a utilização de IA em atividades de aprendizagem pode aumentar a motivação e a engajamento dos alunos, incentivando-os a participar mais ativamente no processo de aprendizagem e a refletir sobre os conteúdos apresentados.",
+      "explanation": "Esta afirmação carece de evidência concreta. O Debater B cita 'estudos', mas não fornece detalhes sobre esses estudos, suas metodologias ou resultados, o que dificulta a avaliação da validade das afirmações.",
+      "severity": "high"
+    },
+    {
+      "target_agent": "Debater A",
+      "round": 2,
+      "issue_type": "weakness",
+      "quoted_text": "Embora concordemos que a IA pode ser usada de forma estratégica para promover a reflexão e a motivação, a evidência mostra que a automação do processo criativo pode limitar a exploração de múltiplas perspectivas e estratégias, prejudicando o desenvolvimento do pensamento crítico.",
+      "explanation": "A afirmação de que a automação do processo criativo pela IA limita a exploração de múltiplas perspectivas e estratégias é uma generalização indevida, pois não fornece evidências específicas ou estudos que comprovem essa afirmação. Além disso, a declaração de que a automação prejudica o pensamento crítico é uma generalização que não considera diferentes contextos e usos da IA.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 2,
+      "issue_type": "weakness",
+      "quoted_text": "A automação do processo criativo através de ferramentas de IA pode, em alguns casos, promover a criatividade ao permitir que os alunos explorem diferentes ideias e soluções, enriquecendo seu repertório de pensamento crítico.",
+      "explanation": "A afirmação de que a automação do processo criativo pode promover a criatividade é uma generalização indevida, pois não fornece evidências específicas ou estudos que comprovem essa afirmação. Além disso, a declaração de que a automação pode enriquecer o repertório de pensamento crítico é uma generalização que não considera diferentes contextos e usos da IA.",
+      "severity": "medium"
+    }
+  ],
+  "evaluation": {
+    "scores": {
+      "Debater A": {
+        "clarity": 4,
+        "coherence": 3,
+        "relevance": 4,
+        "responsiveness": 4,
+        "support": 3
+      },
+      "Debater B": {
+        "clarity": 4,
+        "coherence": 4,
+        "relevance": 4,
+        "responsiveness": 4,
+        "support": 4
+      }
+    },
+    "score_justifications": {
+      "Debater A": "O Debater A apresentou argumentos relevantes e claramente formulados, mas repetiu exemplos entre as rondas e não forneceu evidências concretas para apoiar suas afirmações.",
+      "Debater B": "O Debater B apresentou argumentos relevantes, claramente formulados e coerentes, respondendo diretamente ao adversário e fornecendo evidências para apoiar suas afirmações."
+    },
+    "strongest_arguments": {
+      "Debater A": [
+        "A automação do processo criativo através de ferramentas de IA pode limitar a exploração de múltiplas perspectivas e estratégias de resolução de problemas, que são fundamentais para o desenvolvimento do pensamento crítico."
+      ],
+      "Debater B": [
+        "A chave não está em eliminar a IA, mas em garantir que ela seja usada de forma estratégica e ética, promovendo o desenvolvimento do pensamento crítico em vez de o comprometer."
+      ]
+    },
+    "weaknesses": [
+      "Repetição de exemplos entre as rondas",
+      "Falta de evidências concretas"
+    ],
+    "contradictions": [
+      ""
+    ],
+    "points_of_agreement": [
+      "A importância do desenvolvimento do pensamento crítico no ensino superior"
+    ],
+    "points_of_disagreement": [
+      "A utilização de IA pode limitar ou promover o pensamento crítico"
+    ],
+    "verdict": "Debater B",
+    "justification": "O Debater B apresentou argumentos mais consistentes e coerentes, respondendo diretamente ao adversário e fornecendo evidências para apoiar suas afirmações. Embora ambos tenham apresentado argumentos relevantes, o Debater B demonstrou maior clareza e consistência em suas respostas.",
+    "confidence": "medium",
+    "confidence_explanation": "A confiança média é justificada pela presença de evidências e a coerência nas respostas do Debater B, embora ambos os debatedores tenham apresentado argumentos relevantes e o Debater A tenha feito observações pertinentes, a falta de evidências concretas e a repetição de exemplos entre as rondas do Debater A reduziram sua pontuação."
+  },
+  "semantic_analysis": {
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "repetition_threshold": 0.82,
+    "global_diversity": 0.0502,
+    "agent_stats": {
+      "Debater A": {
+        "diversity_score": 0.0178,
+        "avg_consecutive_similarity": 0.9858,
+        "avg_opponent_alignment": 0.8405,
+        "repetition_count": 2
+      },
+      "Debater B": {
+        "diversity_score": 0.0393,
+        "avg_consecutive_similarity": 0.95,
+        "avg_opponent_alignment": 0.7029,
+        "repetition_count": 2
+      }
+    },
+    "repetitions": [
+      {
+        "agent": "Debater A",
+        "round_a": 0,
+        "round_b": 1,
+        "similarity": 0.9907
+      },
+      {
+        "agent": "Debater A",
+        "round_a": 1,
+        "round_b": 2,
+        "similarity": 0.9809
+      },
+      {
+        "agent": "Debater B",
+        "round_a": 0,
+        "round_b": 1,
+        "similarity": 0.9507
+      },
+      {
+        "agent": "Debater B",
+        "round_a": 1,
+        "round_b": 2,
+        "similarity": 0.9494
+      }
+    ]
+  },
+  "metrics": {
+    "duration_seconds": 233.73,
+    "llm_calls": 9
+  }
+}

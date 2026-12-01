@@ -1,0 +1,119 @@
+{
+  "id": "3a0b3a3792f5",
+  "created_at": "2026-11-30T10:39:26.559103Z",
+  "config": {
+    "topic": "O uso de IA generativa no ensino superior prejudica o desenvolvimento do pensamento crítico.",
+    "num_rounds": 1,
+    "debater_a_model": "qwen2.5:7b",
+    "debater_b_model": "qwen2.5:7b",
+    "critic_model": "qwen2.5:7b",
+    "judge_model": "qwen2.5:7b",
+    "debater_temperature": 0.6,
+    "analyst_temperature": 0.2,
+    "enable_critic": false,
+    "enable_judge": true
+  },
+  "arguments": [
+    {
+      "agent": "Debater A",
+      "round": 0,
+      "position": "favor",
+      "main_argument": "O uso de IA generativa no ensino superior pode auxiliar o desenvolvimento do pensamento crítico.",
+      "supporting_points": [
+        "Permite uma avaliação mais objetiva dos estudantes",
+        "Fomenta a criatividade e a inovação",
+        "Facilita a personalização do ensino"
+      ],
+      "response_to_opponent": "",
+      "conclusion": "Portanto, a integração de IA generativa no ensino superior pode ser um instrumento valioso para o desenvolvimento do pensamento crítico, desde que utilizada de maneira estratégica e ética."
+    },
+    {
+      "agent": "Debater B",
+      "round": 0,
+      "position": "contra",
+      "main_argument": "O uso de IA generativa no ensino superior pode prejudicar o desenvolvimento do pensamento crítico.",
+      "supporting_points": [
+        "Pode levar a uma dependência excessiva de tecnologia",
+        "Pode reduzir a participação ativa do aluno",
+        "Pode dificultar a avaliação real do conhecimento do aluno"
+      ],
+      "response_to_opponent": "",
+      "conclusion": "Portanto, é importante considerar cuidadosamente as implicações potenciais antes de integrar IA generativa no ensino superior para evitar prejuízos ao desenvolvimento do pensamento crítico."
+    }
+  ],
+  "critiques": [],
+  "evaluation": {
+    "scores": {
+      "Debater A": {
+        "clarity": 4,
+        "coherence": 4,
+        "relevance": 4,
+        "responsiveness": 4,
+        "support": 4
+      },
+      "Debater B": {
+        "clarity": 4,
+        "coherence": 3,
+        "relevance": 4,
+        "responsiveness": 4,
+        "support": 3
+      }
+    },
+    "score_justifications": {
+      "Debater A": "O Debater A apresentou uma tese clara e relevantes, com argumentos que respondem diretamente ao adversário. Os pontos de suporte são relevantes e o raciocínio é coerente.",
+      "Debater B": "O Debater B também apresentou uma tese clara e relevantes, mas com uma ligeira falta de coerência entre as rondas. Os argumentos são relevantes, mas alguns exemplos são repetidos."
+    },
+    "strongest_arguments": {
+      "Debater A": [
+        "Permite uma avaliação mais objetiva dos estudantes",
+        "Fomenta a criatividade e a inovação",
+        "Facilita a personalização do ensino"
+      ],
+      "Debater B": [
+        "Pode levar a uma dependência excessiva de tecnologia",
+        "Pode reduzir a participação ativa do aluno",
+        "Pode dificultar a avaliação real do conhecimento do aluno"
+      ]
+    },
+    "weaknesses": [
+      "Nenhuma fragilidade significativa identificada nos argumentos apresentados por ambos os debatedores."
+    ],
+    "contradictions": [
+      "Lista vazia"
+    ],
+    "points_of_agreement": [
+      "Ambos concordam que a integração de IA generativa no ensino superior requer cuidadosa consideração."
+    ],
+    "points_of_disagreement": [
+      "O principal ponto de divergência é a posição sobre se o uso de IA generativa pode auxiliar ou prejudicar o desenvolvimento do pensamento crítico."
+    ],
+    "verdict": "Debater A",
+    "justification": "O Debater A apresentou uma argumentação mais sólida e coerente, com uma tese clara e argumentos que respondem diretamente ao adversário. Embora ambos os debatedores tenham apresentado argumentos relevantes, o Debater A demonstrou uma melhor estruturação e coerência em suas argumentações.",
+    "confidence": "high",
+    "confidence_explanation": "A confiança é alta devido à clareza e coerência das argumentações apresentadas, sem evidências de repetição de exemplos ou falta de suporte. No entanto, a diferença entre as pontuações é pequena, o que sugere uma competição equilibrada entre os debatedores."
+  },
+  "semantic_analysis": {
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "repetition_threshold": 0.82,
+    "global_diversity": 0.0584,
+    "agent_stats": {
+      "Debater A": {
+        "diversity_score": 0.0,
+        "avg_consecutive_similarity": 0.0,
+        "avg_opponent_alignment": 0.0,
+        "repetition_count": 0
+      },
+      "Debater B": {
+        "diversity_score": 0.0,
+        "avg_consecutive_similarity": 0.0,
+        "avg_opponent_alignment": 0.0,
+        "repetition_count": 0
+      }
+    },
+    "repetitions": []
+  },
+  "metrics": {
+    "duration_seconds": 50.71,
+    "llm_calls": 2
+  }
+}

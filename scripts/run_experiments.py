@@ -71,7 +71,6 @@ SINGLE_LLM_JSON_TEMPLATE = """{
 
 
 def run_single_llm_baseline(topic: str, model_name: str, temperature: float = 0.6) -> DebateSession:
-    """Executa a baseline Single LLM (1 chamada gera ambos os lados + 1 chamada do Juiz)."""
     start_time = time.perf_counter()
     llm_base = get_crewai_llm(model_name, temperature)
     llm_judge = get_crewai_llm(model_name, 0.2)
@@ -136,7 +135,6 @@ def run_single_llm_baseline(topic: str, model_name: str, temperature: float = 0.
 
 
 def build_experiment_plan() -> list[dict]:
-    """Define os 3 blocos experimentais (10 execuções no total)."""
     return [
         # --- BLOCO 1: Estudo de Profundidade (1 vs. 2 vs. 5 rondas) ---
         {
@@ -331,7 +329,6 @@ def extract_row(exp_meta: dict, session: DebateSession) -> dict:
 
 
 def save_summaries(plan: list[dict]) -> None:
-    """Reconstrói summary.csv e summary.md a partir de todos os JSONs já concluídos."""
     rows: list[dict] = []
     for exp in plan:
         json_path = EXPERIMENTS_DIR / f"{exp['exp_id']}.json"

@@ -84,7 +84,6 @@ def _position_instruction(position: Position) -> str:
 
 
 def format_compact_history(history: list[Argument]) -> str:
-    """Formata o histórico anterior de forma compacta para injeção no contexto."""
     if not history:
         return "Sem intervenções anteriores."
 
@@ -99,7 +98,6 @@ def format_compact_history(history: list[Argument]) -> str:
 
 
 def format_full_transcript(arguments: list[Argument]) -> str:
-    """Formata o histórico completo do debate de forma limpa para o Juiz."""
     blocks: list[str] = []
     for arg in arguments:
         pts = "\n".join(f"  * {p}" for p in arg.supporting_points)

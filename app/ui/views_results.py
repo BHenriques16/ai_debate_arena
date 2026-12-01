@@ -104,7 +104,6 @@ def _render_score_bars(scores_a, scores_b) -> None:
 
 
 def render_session_results(session: DebateSession) -> None:
-    """Apresenta os resultados completos de uma DebateSession."""
     st.markdown(f"### {session.config.topic}")
     st.caption(
         f"Sessão `{session.id}` · {session.config.num_rounds} ronda(s) de réplica · "
@@ -117,11 +116,11 @@ def render_session_results(session: DebateSession) -> None:
             "Avaliação Final",
             "Arena do Debate",
             f"Análise Crítica ({len(session.critiques)})",
-            "Métricas de PLN",
+            "Métricas de NLP",
         ]
     )
 
-    # --- Separador 1: Avaliação do Juiz ---
+    # Separador 1: Avaliação do Juiz
     with tab_eval:
         ev = session.evaluation
         if ev is None:
@@ -210,7 +209,7 @@ def render_session_results(session: DebateSession) -> None:
                 "devem ser interpretados como apoio analítico, não como verdade objetiva."
             )
 
-    # --- Separador 2: Arena do Debate ---
+    # Separador 2: Arena do Debate
     with tab_debate:
         rounds = sorted({arg.round for arg in session.arguments})
         for r in rounds:
@@ -225,7 +224,7 @@ def render_session_results(session: DebateSession) -> None:
                     with col_b:
                         render_argument_card(arg)
 
-    # --- Separador 3: Análise Crítica ---
+    # Separador 3: Análise Crítica
     with tab_critics:
         if not session.critiques:
             st.info("Não existem críticas registadas para este debate.")
@@ -233,7 +232,7 @@ def render_session_results(session: DebateSession) -> None:
             for critique in session.critiques:
                 render_critique_card(critique)
 
-    # --- Separador 4: Métricas de PLN (Embeddings) ---
+    # Separador 4: Métricas de PLN (Embeddings)
     with tab_nlp:
         sem = session.semantic_analysis
         if sem is None:

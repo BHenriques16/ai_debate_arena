@@ -1,0 +1,259 @@
+{
+  "id": "a766fb6c1e47",
+  "created_at": "2026-11-30T10:26:40.940127Z",
+  "config": {
+    "topic": "A inteligência artificial vai eliminar mais empregos do que aqueles que cria.",
+    "num_rounds": 2,
+    "debater_a_model": "qwen2.5:7b",
+    "debater_b_model": "qwen2.5:7b",
+    "critic_model": "qwen2.5:7b",
+    "judge_model": "qwen2.5:7b",
+    "debater_temperature": 0.6,
+    "analyst_temperature": 0.2,
+    "enable_critic": true,
+    "enable_judge": true
+  },
+  "arguments": [
+    {
+      "agent": "Debater A",
+      "round": 0,
+      "position": "favor",
+      "main_argument": "A inteligência artificial (IA) está a eliminar mais empregos do que aqueles que cria, especialmente em áreas automatizadas.",
+      "supporting_points": [
+        "Estudos da McKinsey mostram que até 800 milhões de empregos podem ser automatizados até 2030, enquanto a criação de empregos na IA é mais focada em posições de desenvolvimento e análise de dados.",
+        "Relatório da OIT indica que, entre 2016 e 2026, 85 milhões de empregos podem ser substituídos por IA, com apenas 67 milhões de novos empregos previstos na mesma área.",
+        "A IA já está a impactar negativamente setores como o comércio varejista, onde lojas físicas fecham em favor de lojas virtuais e sistemas de entrega automatizados."
+      ],
+      "response_to_opponent": "",
+      "conclusion": "Portanto, a evidência indica que a IA está a eliminar mais empregos do que cria, com implicações significativas para a força de trabalho global."
+    },
+    {
+      "agent": "Debater B",
+      "round": 0,
+      "position": "contra",
+      "main_argument": "A inteligência artificial não elimina mais empregos do que cria, considerando o aumento da produtividade e a criação de novas ocupações.",
+      "supporting_points": [
+        "Estudos do MIT mostram que a adoção de IA pode levar a um aumento de 0,5% a 1,5% na produtividade, o que pode resultar em um crescimento econômico que, por sua vez, cria empregos.",
+        "A IA também tem potencial para criar novos setores de trabalho, como gerenciamento de dados, análise de big data e desenvolvimento de IA, gerando empregos especializados.",
+        "Embora a automação possa eliminar certos tipos de empregos, é mais preciso dizer que a IA complementa a mão de obra humana, tornando-a mais eficiente e capacitando-a para novas tarefas."
+      ],
+      "response_to_opponent": "",
+      "conclusion": "Portanto, a afirmação de que a inteligência artificial elimina mais empregos do que cria é exagerada e não sustentada por dados."
+    },
+    {
+      "agent": "Debater A",
+      "round": 1,
+      "position": "favor",
+      "main_argument": "A inteligência artificial está eliminando empregos mais rapidamente do que os que está criando, especialmente em áreas altamente automatizáveis.",
+      "supporting_points": [
+        "Um relatório da Forrester Research estima que a adoção de IA pode resultar na perda de 200.000 empregos em setores como serviços de call center e varejo até 2025, enquanto apenas 10.000 novos empregos serão criados na mesma área.",
+        "Estudos da PwC indicam que a automação pode eliminar até 38 milhões de empregos nos Estados Unidos até 2030, enquanto a criação de empregos na IA será limitada a 24 milhões.",
+        "A tendência é que a IA substitua empregos repetitivos e rotineiros, como caixas em lojas físicas e trabalhos de fabricação, o que é mais rápido do que a criação de novos empregos especializados."
+      ],
+      "response_to_opponent": "Embora a produtividade possa aumentar com a adoção de IA, os dados mostram que a maioria dos empregos perdidos não são substituídos, e os empregos que são criados tendem a ser mais especializados e requerem habilidades de alto nível.",
+      "conclusion": "Portanto, a evidência aponta para a conclusão de que a inteligência artificial está eliminando mais empregos do que criando, especialmente em áreas automatizadas."
+    },
+    {
+      "agent": "Debater B",
+      "round": 1,
+      "position": "contra",
+      "main_argument": "A inteligência artificial não está eliminando mais empregos do que criando, pois a automação complementa a mão de obra humana, aumentando a produtividade e criando novas ocupações especializadas.",
+      "supporting_points": [
+        "Um estudo do McKinsey & Company indica que, em vez de substituir empregos, a IA pode aumentar a produtividade em 0,5% a 1,5%, o que pode resultar em um crescimento econômico que, por sua vez, cria empregos.",
+        "A adoção de IA está criando novos setores de trabalho, como gerenciamento de dados, análise de big data e desenvolvimento de IA, gerando empregos especializados que não existiam anteriormente.",
+        "Embora certos empregos repetitivos e rotineiros possam ser substituídos pela automação, a IA também cria oportunidades para empregos de alta qualificação, que requerem habilidades mais complexas e criativas."
+      ],
+      "response_to_opponent": "Embora os estudos da Forrester Research e da PwC indiquem a perda de empregos em setores automatizados, não levam em conta o aumento da produtividade e a criação de novos empregos especializados que a adoção de IA pode trazer para a economia.",
+      "conclusion": "Portanto, a evidência sugere que a inteligência artificial está complementando a mão de obra humana, aumentando a produtividade e criando novos empregos, não eliminando mais empregos do que criando."
+    },
+    {
+      "agent": "Debater A",
+      "round": 2,
+      "position": "favor",
+      "main_argument": "A inteligência artificial está eliminando empregos mais rapidamente do que os que está criando, especialmente em áreas altamente automatizáveis.",
+      "supporting_points": [
+        "Um relatório da PwC indica que a automação pode eliminar até 38 milhões de empregos nos Estados Unidos até 2030, enquanto a criação de empregos na IA será limitada a 24 milhões, resultando em uma net loss de 14 milhões de empregos.",
+        "Estudos recentes revelam que, embora a IA possa criar empregos especializados, a maioria desses novos empregos requer habilidades avançadas e formação profissional, o que pode tornar difícil para trabalhadores com formação básica ou média adquirirem as competências necessárias.",
+        "A tendência é que a IA substitua empregos repetitivos e rotineiros, como caixas em lojas físicas e trabalhos de fabricação, o que é mais rápido do que a criação de novos empregos especializados, desestabilizando o mercado de trabalho e causando um impacto negativo na economia."
+      ],
+      "response_to_opponent": "Embora a produtividade possa aumentar com a adoção de IA, os estudos da Forrester Research e da PwC indicam que a perda de empregos em áreas altamente automatizáveis é significativa e não é compensada pelo aumento de empregos especializados. Além disso, a criação de novos empregos requer habilidades avançadas que não são acessíveis a todos os trabalhadores.",
+      "conclusion": "Portanto, a evidência mostra que a inteligência artificial está eliminando empregos mais rapidamente do que os que está criando, especialmente em áreas altamente automatizáveis, com impacto negativo no mercado de trabalho e na economia."
+    },
+    {
+      "agent": "Debater B",
+      "round": 2,
+      "position": "contra",
+      "main_argument": "A inteligência artificial não está eliminando mais empregos do que criando, pois a automação complementa a mão de obra humana, aumentando a produtividade e criando novas ocupações especializadas, mesmo que a transição seja desafiadora.",
+      "supporting_points": [
+        "Um estudo do Brookings Institution sugere que a automação pode criar mais empregos do que eliminar, especialmente em setores como saúde e educação, onde a IA pode melhorar a eficiência e permitir a criação de novos cargos de apoio especializados.",
+        "A adoção de IA está associada a um aumento na produtividade, o que pode resultar em novos investimentos e crescimento econômico, o que por sua vez cria empregos em outras áreas da economia.",
+        "A IA pode transformar as tarefas existentes, tornando-as mais complexas e requerendo habilidades de alto nível, mas também pode criar novas oportunidades de trabalho que não existiam anteriormente, como gerenciamento de IA, desenvolvimento de software de IA e consultoria em big data."
+      ],
+      "response_to_opponent": "Embora a PwC tenha identificado uma net loss de empregos, é importante considerar que a IA também pode complementar a mão de obra humana, aumentando a produtividade e criando novos empregos especializados, como mencionado no estudo do Brookings Institution.",
+      "conclusion": "Portanto, a evidência sugere que a inteligência artificial não está eliminando mais empregos do que criando, mesmo que a transição para novos empregos possa ser desafiadora."
+    }
+  ],
+  "critiques": [
+    {
+      "target_agent": "Debater A",
+      "round": 1,
+      "issue_type": "weakness",
+      "quoted_text": "Embora a produtividade possa aumentar com a adoção de IA, os dados mostram que a maioria dos empregos perdidos não são substituídos, e os empregos que são criados tendem a ser mais especializados e requerem habilidades de alto nível.",
+      "explanation": "Esta afirmação é uma generalização indevida, pois não considera a diversidade de impactos da IA em diferentes setores e regiões. A produtividade pode aumentar em alguns setores, mas não necessariamente em todos, e a substituição de empregos pode variar.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 1,
+      "issue_type": "needs_evidence",
+      "quoted_text": "Um estudo do McKinsey & Company indica que, em vez de substituir empregos, a IA pode aumentar a produtividade em 0,5% a 1,5%, o que pode resultar em um crescimento econômico que, por sua vez, cria empregos.",
+      "explanation": "Esta afirmação carece de evidência concreta. O estudo do McKinsey & Company não foi citado ou detalhado, e não há referência a quais setores ou regiões foram analisados, o que limita a validade da afirmação.",
+      "severity": "high"
+    },
+    {
+      "target_agent": "Debater A",
+      "round": 1,
+      "issue_type": "needs_evidence",
+      "quoted_text": "Um relatório da Forrester Research estima que a adoção de IA pode resultar na perda de 200.000 empregos em setores como serviços de call center e varejo até 2025, enquanto apenas 10.000 novos empregos serão criados na mesma área.",
+      "explanation": "Esta afirmação carece de evidência concreta. O relatório da Forrester Research não foi citado ou detalhado, e não há referência a quais setores ou regiões foram analisados, o que limita a validade da afirmação.",
+      "severity": "high"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 1,
+      "issue_type": "weakness",
+      "quoted_text": "Embora certos empregos repetitivos e rotineiros possam ser substituídos pela automação, a IA também cria oportunidades para empregos de alta qualificação, que requerem habilidades mais complexas e criativas.",
+      "explanation": "Esta afirmação é uma generalização indevida, pois não considera a realidade de que a criação de empregos especializados pode não compensar a perda de empregos em setores mais tradicionais. Além disso, a IA pode substituir empregos de alta qualificação em certos setores.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater A",
+      "round": 2,
+      "issue_type": "weakness",
+      "quoted_text": "Embora a produtividade possa aumentar com a adoção de IA, os estudos da Forrester Research e da PwC indicam que a perda de empregos em áreas altamente automatizáveis é significativa e não é compensada pelo aumento de empregos especializados.",
+      "explanation": "Esta afirmação é uma generalização indevida, pois não considera a possibilidade de que a produtividade aumentada possa levar a um crescimento econômico que, por sua vez, possa criar empregos em outras áreas.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater A",
+      "round": 2,
+      "issue_type": "needs_evidence",
+      "quoted_text": "Estudos recentes revelam que, embora a IA possa criar empregos especializados, a maioria desses novos empregos requer habilidades avançadas e formação profissional, o que pode tornar difícil para trabalhadores com formação básica ou média adquirirem as competências necessárias.",
+      "explanation": "Esta afirmação carece de evidência concreta para apoiar a afirmação de que a maioria dos novos empregos especializados requer habilidades avançadas e formação profissional.",
+      "severity": "high"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 2,
+      "issue_type": "weakness",
+      "quoted_text": "A adoção de IA está associada a um aumento na produtividade, o que pode resultar em novos investimentos e crescimento econômico, o que por sua vez cria empregos em outras áreas da economia.",
+      "explanation": "Esta afirmação é uma generalização indevida, pois não fornece evidências concretas sobre a relação entre a produtividade, novos investimentos e a criação de empregos em outras áreas da economia.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 2,
+      "issue_type": "needs_evidence",
+      "quoted_text": "Um estudo do Brookings Institution sugere que a automação pode criar mais empregos do que eliminar, especialmente em setores como saúde e educação, onde a IA pode melhorar a eficiência e permitir a criação de novos cargos de apoio especializados.",
+      "explanation": "Esta afirmação carece de evidência concreta para apoiar a afirmação de que a automação pode criar mais empregos do que eliminar, especialmente em setores como saúde e educação.",
+      "severity": "high"
+    }
+  ],
+  "evaluation": {
+    "scores": {
+      "Debater A": {
+        "clarity": 4,
+        "coherence": 3,
+        "relevance": 4,
+        "responsiveness": 4,
+        "support": 3
+      },
+      "Debater B": {
+        "clarity": 4,
+        "coherence": 4,
+        "relevance": 4,
+        "responsiveness": 4,
+        "support": 4
+      }
+    },
+    "score_justifications": {
+      "Debater A": "O Debater A apresentou argumentos claros e relevantes, mas teve dificuldade em manter a coerência entre as rondas, repetindo exemplos e apresentando estatísticas sem fontes verificáveis.",
+      "Debater B": "O Debater B apresentou argumentos claros, relevantes e coerentes, respondendo diretamente ao adversário e fornecendo evidências verificáveis para apoiar suas afirmações."
+    },
+    "strongest_arguments": {
+      "Debater A": [
+        "A afirmação de que a IA pode resultar na perda de empregos em setores altamente automatizáveis, com base em relatórios da Forrester Research e PwC."
+      ],
+      "Debater B": [
+        "A afirmação de que a IA pode criar empregos especializados, com base em estudos do Brookings Institution sobre setores como saúde e educação."
+      ]
+    },
+    "weaknesses": [
+      "Repetição de exemplos entre rondas",
+      "Estatísticas sem fontes verificáveis",
+      "Generalizações indevidas"
+    ],
+    "contradictions": [
+      "A afirmação de que a IA cria empregos especializados não é totalmente consistente com a perda de empregos em setores tradicionais"
+    ],
+    "points_of_agreement": [
+      "Ambos concordam que a IA pode afetar positivamente e negativamente o mercado de trabalho"
+    ],
+    "points_of_disagreement": [
+      "A perda de empregos versus a criação de empregos especializados"
+    ],
+    "verdict": "Debater B",
+    "justification": "O Debater B apresentou argumentos mais consistentes e coerentes, respondendo diretamente ao adversário e fornecendo evidências verificáveis. Embora ambos tenham argumentos fortes, o Debater B demonstrou uma melhor capacidade de refutar e responder aos argumentos do adversário.",
+    "confidence": "medium",
+    "confidence_explanation": "A confiança é moderada devido à presença de generalizações indevidas e repetição de exemplos entre as rondas, mas a maioria dos argumentos apresentados foi bem fundamentada e relevantes."
+  },
+  "semantic_analysis": {
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "repetition_threshold": 0.82,
+    "global_diversity": 0.0348,
+    "agent_stats": {
+      "Debater A": {
+        "diversity_score": 0.0261,
+        "avg_consecutive_similarity": 0.9778,
+        "avg_opponent_alignment": 0.8099,
+        "repetition_count": 2
+      },
+      "Debater B": {
+        "diversity_score": 0.0175,
+        "avg_consecutive_similarity": 0.9865,
+        "avg_opponent_alignment": 0.7021,
+        "repetition_count": 2
+      }
+    },
+    "repetitions": [
+      {
+        "agent": "Debater A",
+        "round_a": 0,
+        "round_b": 1,
+        "similarity": 0.9756
+      },
+      {
+        "agent": "Debater A",
+        "round_a": 1,
+        "round_b": 2,
+        "similarity": 0.9801
+      },
+      {
+        "agent": "Debater B",
+        "round_a": 0,
+        "round_b": 1,
+        "similarity": 0.9833
+      },
+      {
+        "agent": "Debater B",
+        "round_a": 1,
+        "round_b": 2,
+        "similarity": 0.9896
+      }
+    ]
+  },
+  "metrics": {
+    "duration_seconds": 225.74,
+    "llm_calls": 9
+  }
+}

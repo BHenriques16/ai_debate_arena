@@ -30,7 +30,6 @@ ProgressCallback = Callable[[str, object], None]
 
 
 class DebateService:
-    """Orquestra a execução multi-ronda de debates, análise crítica, avaliação, PLN e persistência."""
 
     def __init__(
         self,
@@ -48,7 +47,6 @@ class DebateService:
         on_event: ProgressCallback | None = None,
         save_to_disk: bool = True,
     ) -> DebateSession:
-        """Executa o fluxo completo: Abertura -> Rondas (+ Crítico) -> Juiz -> PLN -> Persistência."""
         if config.num_rounds > settings.max_rounds:
             raise ValueError(
                 f"Número de rondas ({config.num_rounds}) excede o limite máximo ({settings.max_rounds})."

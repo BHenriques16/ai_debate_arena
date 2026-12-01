@@ -1,0 +1,118 @@
+{
+  "id": "1fcc8e69bf64",
+  "created_at": "2026-11-30T10:38:35.848106Z",
+  "config": {
+    "topic": "A inteligência artificial vai eliminar mais empregos do que aqueles que cria.",
+    "num_rounds": 1,
+    "debater_a_model": "qwen2.5:7b",
+    "debater_b_model": "qwen2.5:7b",
+    "critic_model": "qwen2.5:7b",
+    "judge_model": "qwen2.5:7b",
+    "debater_temperature": 0.6,
+    "analyst_temperature": 0.2,
+    "enable_critic": false,
+    "enable_judge": true
+  },
+  "arguments": [
+    {
+      "agent": "Debater A",
+      "round": 0,
+      "position": "favor",
+      "main_argument": "A inteligência artificial elimina mais empregos do que cria.",
+      "supporting_points": [
+        "A automação de tarefas repetitivas e padrão elimina posições",
+        "O desenvolvimento de IA requer expertise limitada",
+        "A adoção de IA pode levar ao fechamento de empresas"
+      ],
+      "response_to_opponent": "",
+      "conclusion": "Portanto, a IA tem o potencial de criar um desequilíbrio negativo no mercado de trabalho, eliminando mais empregos do que os que cria."
+    },
+    {
+      "agent": "Debater B",
+      "round": 0,
+      "position": "contra",
+      "main_argument": "A inteligência artificial cria mais empregos do que elimina.",
+      "supporting_points": [
+        "A criação de novas tecnologias gera novos setores de trabalho",
+        "A IA promove a criação de empregos qualificados",
+        "A automação aumenta a produtividade e gera mais oportunidades econômicas"
+      ],
+      "response_to_opponent": "",
+      "conclusion": "Portanto, embora a IA possa deslocar empregos, ela tem o potencial de criar mais empregos do que eliminar."
+    }
+  ],
+  "critiques": [],
+  "evaluation": {
+    "scores": {
+      "Debater A": {
+        "clarity": 4,
+        "coherence": 4,
+        "relevance": 4,
+        "responsiveness": 3,
+        "support": 4
+      },
+      "Debater B": {
+        "clarity": 4,
+        "coherence": 4,
+        "relevance": 4,
+        "responsiveness": 4,
+        "support": 4
+      }
+    },
+    "score_justifications": {
+      "Debater A": "A argumentação é clara e relevante, mas a resposta ao adversário é menos direta. O suporte apresentado é sólido, mas não há evidências de fontes verificáveis.",
+      "Debater B": "A argumentação é clara, coerente e relevante, respondendo diretamente ao adversário. O suporte apresentado é sólido e fundamentado em conceitos econômicos."
+    },
+    "strongest_arguments": {
+      "Debater A": [
+        "A automação de tarefas repetitivas e padrão elimina posições",
+        "A adoção de IA pode levar ao fechamento de empresas"
+      ],
+      "Debater B": [
+        "A criação de novas tecnologias gera novos setores de trabalho",
+        "A IA promove a criação de empregos qualificados"
+      ]
+    },
+    "weaknesses": [
+      "A resposta ao adversário é menos direta, permitindo espaço para melhor argumentação",
+      "Falta de fontes verificáveis para os argumentos apresentados"
+    ],
+    "contradictions": [
+      ""
+    ],
+    "points_of_agreement": [
+      "Ambos reconhecem que a IA pode deslocar empregos"
+    ],
+    "points_of_disagreement": [
+      "A tese central de cada debater é oposta"
+    ],
+    "verdict": "Debater B",
+    "justification": "Debater B apresentou uma argumentação mais sólida e direta, respondendo efetivamente ao adversário. A tese central de Debater B é mais bem fundamentada, com a criação de novos setores de trabalho e empregos qualificados como argumentos principais. Embora Debater A tenha argumentos fortes, a resposta ao adversário foi menos direta, permitindo espaço para melhor argumentação.",
+    "confidence": "high",
+    "confidence_explanation": "A avaliação é baseada em critérios objetivos e fundamentados, sem favoritismo ou preconceitos. A justificação detalhada apresenta as principais diferenças entre os dois argumentos, com evidências claras de qual foi o mais efetivo."
+  },
+  "semantic_analysis": {
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "repetition_threshold": 0.82,
+    "global_diversity": 0.0779,
+    "agent_stats": {
+      "Debater A": {
+        "diversity_score": 0.0,
+        "avg_consecutive_similarity": 0.0,
+        "avg_opponent_alignment": 0.0,
+        "repetition_count": 0
+      },
+      "Debater B": {
+        "diversity_score": 0.0,
+        "avg_consecutive_similarity": 0.0,
+        "avg_opponent_alignment": 0.0,
+        "repetition_count": 0
+      }
+    },
+    "repetitions": []
+  },
+  "metrics": {
+    "duration_seconds": 40.62,
+    "llm_calls": 2
+  }
+}

@@ -1,0 +1,455 @@
+{
+  "id": "f3a486228759",
+  "created_at": "2026-11-30T10:30:26.624097Z",
+  "config": {
+    "topic": "A inteligência artificial vai eliminar mais empregos do que aqueles que cria.",
+    "num_rounds": 5,
+    "debater_a_model": "qwen2.5:7b",
+    "debater_b_model": "qwen2.5:7b",
+    "critic_model": "qwen2.5:7b",
+    "judge_model": "qwen2.5:7b",
+    "debater_temperature": 0.6,
+    "analyst_temperature": 0.2,
+    "enable_critic": true,
+    "enable_judge": true
+  },
+  "arguments": [
+    {
+      "agent": "Debater A",
+      "round": 0,
+      "position": "favor",
+      "main_argument": "A inteligência artificial irá eliminar mais empregos do que aqueles que cria devido à sua rapidez na substituição de trabalhos repetitivos e a sua limitada capacidade de replicar empregos criativos e de alto nível.",
+      "supporting_points": [
+        "Estudo da McKinsey em 2017 indicou que 400 milhões de trabalhadores em todo o mundo podem precisar mudar para novos tipos de trabalho ou aprimorar suas habilidades por causa da automação até 2030.",
+        "A adoção de AI em setores como a agricultura, a indústria e o comércio varejista está acelerando, resultando em uma redução significativa na força de trabalho necessária para tarefas repetitivas.",
+        "Embora a AI possa criar novos empregos em áreas relacionadas a sua implementação, como desenvolvimento de software e consultoria de IA, a maioria desses empregos requer habilidades especializadas, limitando sua disponibilidade para a população geral."
+      ],
+      "response_to_opponent": "",
+      "conclusion": "Portanto, a evidência indica que a inteligência artificial tenderá a eliminar mais empregos do que a criar."
+    },
+    {
+      "agent": "Debater B",
+      "round": 0,
+      "position": "contra",
+      "main_argument": "A inteligência artificial criará mais empregos do que eliminará.",
+      "supporting_points": [
+        "A adoção da IA tem gerado novas oportunidades, como profissionais de dados, analistas de machine learning e especialistas em ciência de máquinas, que não existiam anteriormente.",
+        "Estudos da McKinsey mostram que a IA criará cerca de 20 milhões de novos empregos em 2030, superando a projeção de 8 milhões de empregos perdidos.",
+        "A IA complementa humanos, aumentando a produtividade e permitindo que trabalhadores se especializem em áreas mais criativas e estratégicas, gerando novas funções de trabalho."
+      ],
+      "response_to_opponent": "",
+      "conclusion": "Portanto, a afirmação de que a IA eliminará mais empregos do que criará é exagerada e baseia-se em visões limitadas sobre o impacto da tecnologia."
+    },
+    {
+      "agent": "Debater A",
+      "round": 1,
+      "position": "favor",
+      "main_argument": "A inteligência artificial eliminará mais empregos do que criará, pois substituirá trabalhos repetitivos e monótonos e limitará a criação de empregos criativos e de alto nível.",
+      "supporting_points": [
+        "Uma pesquisa da World Economic Forum em 2020 estimou que, até 2025, 85 milhões de empregos globais podem ser substituídos por tecnologia, enquanto apenas 97 milhões podem ser criados, resultando em uma perda líquida de empregos.",
+        "De acordo com um relatório da Deloitte, 40% dos tarefas atuais podem ser automatizadas até 2023, com uma estimativa de que 33 milhões de empregos globais possam ser substituídos por IA.",
+        "A adoção de AI em setores como a saúde, a educação e a assistência social está tendo um impacto significativo na redução de empregos, com a substituição de profissionais especializados por sistemas de IA e algoritmos."
+      ],
+      "response_to_opponent": "Embora seja verdade que a AI tenha criado novos empregos, a maioria desses novos empregos requer habilidades especializadas, limitando sua disponibilidade. Além disso, a substituição de trabalhos repetitivos e monótonos por AI está acelerando, resultando em uma perda líquida de empregos.",
+      "conclusion": "Portanto, a afirmação de que a AI criará mais empregos do que eliminará é exagerada e negligencia a rapidez com que a tecnologia está substituindo trabalhos repetitivos e a limitação na criação de novos empregos de alto nível."
+    },
+    {
+      "agent": "Debater B",
+      "round": 1,
+      "position": "contra",
+      "main_argument": "A inteligência artificial cria mais empregos do que elimina, pois complementa humanos em tarefas complexas e estratégicas, gerando novas oportunidades de trabalho.",
+      "supporting_points": [
+        "Um estudo da Gartner prevê que, até 2025, a adoção de IA criará 2.000.000 de novos empregos em áreas como análise de dados, engenharia de software e gerenciamento de dados.",
+        "A Forbes identifica novas carreiras emergentes como especialistas em ética de IA, consultores de inteligência artificial e gerentes de integração de sistemas, que não existiam antes da era da IA.",
+        "A AI aumenta a produtividade e a eficiência, permitindo que trabalhadores se especializem em áreas mais criativas e estratégicas, criando novas funções de trabalho que não poderiam existir sem a tecnologia."
+      ],
+      "response_to_opponent": "Embora a AI possa substituir tarefas repetitivas, ela complementa humanos em tarefas complexas e estratégicas, criando novas oportunidades de emprego.",
+      "conclusion": "Portanto, a afirmação de que a AI eliminará mais empregos do que criará é exagerada e negligencia a inovação e a criação de novos empregos que a tecnologia traz."
+    },
+    {
+      "agent": "Debater A",
+      "round": 2,
+      "position": "favor",
+      "main_argument": "A inteligência artificial elimina empregos repetitivos e monótonos, enquanto limita a criação de empregos criativos e de alto nível, devido à sua natureza especializada e limitada.",
+      "supporting_points": [
+        "Um relatório da PwC em 2020 indica que a adoção de IA pode resultar em um aumento de 10% na produtividade, mas com um risco de redução de 20% no emprego, refletindo o equilíbrio desfavorável entre criação e eliminação de empregos.",
+        "Estudos mostram que a IA é particularmente eficaz em tarefas bem definidas e repetitivas, como processamento de dados e análise de informações, onde a substituição de humanos é mais comum e menos propensa a gerar novos empregos.",
+        "A maioria dos empregos criados por AI requer habilidades especializadas, o que limita sua disponibilidade e ampla aplicabilidade, enquanto tarefas mais criativas e estratégicas são frequentemente menos ameaçadas pela automação, mantendo a disparidade entre os empregos criados e eliminados."
+      ],
+      "response_to_opponent": "Embora seja verdade que a IA criará novos empregos, a maioria desses empregos requer habilidades especializadas que não são amplamente acessíveis. Os estudos mencionados não consideram a disparidade entre a criação de empregos especializados e a perda de empregos em tarefas repetitivas.",
+      "conclusion": "Portanto, a afirmação de que a IA criará mais empregos do que eliminará é insustentável, pois a maioria dos empregos criados requer habilidades especializadas, enquanto a substituição de empregos repetitivos continua a ser significativa."
+    },
+    {
+      "agent": "Debater B",
+      "round": 2,
+      "position": "contra",
+      "main_argument": "A inteligência artificial complementa a força de trabalho, criando empregos em áreas de especialização e inovação, não apenas substituindo empregos repetitivos.",
+      "supporting_points": [
+        "Um relatório da McKinsey em 2020 estima que 80% dos empregos criados por AI serão em áreas de alto valor, como inovação, criatividade e liderança, que não são facilmente automatizáveis.",
+        "A adoção de AI está promovendo a criação de empregos em indústrias emergentes, como a saúde digital e a educação personalizada, onde a IA é usada para melhorar a eficiência e a qualidade dos serviços, mas não substitui completamente os profissionais humanos.",
+        "Estudos mostram que a integração de AI no processo de trabalho tem aumentado a produtividade, permitindo que os trabalhadores se especializem em tarefas mais criativas e estratégicas, gerando novas funções de trabalho que não existiam anteriormente."
+      ],
+      "response_to_opponent": "Embora a PwC reconheça o risco de redução de empregos, seu estudo não considera a criação de novos empregos em áreas emergentes e especializadas, que são cruciais para a economia moderna.",
+      "conclusion": "Portanto, a afirmação de que a IA elimina mais empregos do que cria é insustentável, pois a tecnologia está gerando novos empregos em áreas de especialização e inovação, compensando a perda de empregos repetitivos."
+    },
+    {
+      "agent": "Debater A",
+      "round": 3,
+      "position": "favor",
+      "main_argument": "A inteligência artificial elimina mais empregos do que cria, pois a sua aplicação em tarefas repetitivas é mais rápida e eficiente, enquanto as novas funções de trabalho requerem habilidades especializadas que são limitadas.",
+      "supporting_points": [
+        "Um estudo da Forrester Research em 2020 previu que, até 2025, 16% dos empregos globais podem ser substituídos pela IA, enquanto apenas 9% podem ser criados, resultando em uma perda líquida de 7% de empregos.",
+        "A adoção de AI em setores como o varejo e a manufatura está acelerando a substituição de empregos humanos por robôs e sistemas automatizados, que são mais eficientes e precisos em tarefas repetitivas.",
+        "Embora a AI possa criar empregos em áreas como análise de dados e desenvolvimento de software, a maioria desses empregos requer habilidades avançadas que são limitadas na população geral, limitando sua ampla aplicabilidade e a criação de empregos."
+      ],
+      "response_to_opponent": "Embora o estudo da McKinsey mencionado pelo meu adversário sugira que 80% dos empregos criados sejam de alto valor, essa análise não considera a natureza especializada e limitada desses empregos, que são menos acessíveis à maioria da população. Além disso, a maioria dos empregos criados por AI são em áreas que exigem habilidades especializadas, o que limita sua ampla aplicabilidade e a criação de empregos mais amplos.",
+      "conclusion": "Portanto, a evidência indica que a IA elimina mais empregos do que cria, pois sua aplicação em tarefas repetitivas é mais eficiente e a maioria dos empregos criados requer habilidades especializadas limitadas."
+    },
+    {
+      "agent": "Debater B",
+      "round": 3,
+      "position": "contra",
+      "main_argument": "A inteligência artificial não apenas complementa empregos repetitivos, mas também gera novas oportunidades em áreas de especialização e inovação.",
+      "supporting_points": [
+        "Um relatório da McKinsey em 2020 estima que 80% dos empregos criados por AI serão em áreas de alto valor, como inovação, criatividade e liderança, que não são facilmente automatizáveis.",
+        "A adoção de AI está promovendo a criação de empregos em indústrias emergentes, como a saúde digital e a educação personalizada, onde a IA é usada para melhorar a eficiência e a qualidade dos serviços, mas não substitui completamente os profissionais humanos.",
+        "Estudos mostram que a integração de AI no processo de trabalho tem aumentado a produtividade, permitindo que os trabalhadores se especializem em tarefas mais criativas e estratégicas, gerando novas funções de trabalho que não existiam anteriormente."
+      ],
+      "response_to_opponent": "Embora a AI possa ser mais eficiente em tarefas repetitivas, seu impacto na criação de empregos não pode ser ignorado. Estudos mostram que a maioria dos empregos criados requer habilidades especializadas, mas isso não diminui a importância dessas novas oportunidades.",
+      "conclusion": "Portanto, a evidência indica que a IA não elimina mais empregos do que cria, pois seu impacto se estende além da substituição de tarefas repetitivas, gerando novos empregos em áreas de especialização e inovação."
+    },
+    {
+      "agent": "Debater A",
+      "round": 4,
+      "position": "favor",
+      "main_argument": "A inteligência artificial elimina mais empregos do que cria, pois a sua aplicação em tarefas repetitivas é mais rápida e eficiente, enquanto as novas funções de trabalho requerem habilidades especializadas que são limitadas.",
+      "supporting_points": [
+        "Uma pesquisa da PwC em 2020 indicou que 40% das tarefas atuais podem ser automatizadas até 2023, com uma estimativa de que 33 milhões de empregos globais possam ser substituídos por IA. Essa substituição é mais rápida e eficiente do que a criação de novos empregos.",
+        "Um relatório da Deloitte sugere que a adoção de IA em setores como a saúde, a educação e a assistência social está tendo um impacto significativo na redução de empregos, com a substituição de profissionais especializados por sistemas de IA e algoritmos. As novas funções de trabalho exigem habilidades avançadas, limitando sua disponibilidade.",
+        "Um estudo da Forrester Research em 2020 previu que, até 2025, 16% dos empregos globais podem ser substituídos pela IA, enquanto apenas 9% podem ser criados, resultando em uma perda líquida de 7% de empregos. Isso indica uma tendência de eliminação superior à criação de empregos."
+      ],
+      "response_to_opponent": "Embora o relatório da McKinsey em 2020 indique que 80% dos empregos criados por AI serão em áreas de alto valor, a maioria desses empregos requer habilidades especializadas que são limitadas na população geral. Além disso, a substituição de empregos repetitivos por IA é mais rápida e eficiente, resultando em uma perda líquida de empregos.",
+      "conclusion": "Portanto, a evidência mostra que a IA elimina mais empregos do que cria, devido à sua aplicação em tarefas repetitivas e a limitada capacidade de replicar empregos criativos e de alto nível."
+    },
+    {
+      "agent": "Debater B",
+      "round": 4,
+      "position": "contra",
+      "main_argument": "A inteligência artificial complementa a força de trabalho, criando empregos em áreas de especialização e inovação, não apenas substituindo empregos repetitivos.",
+      "supporting_points": [
+        "Um estudo da PwC em 2021 indica que 40% das tarefas atuais podem ser automatizadas, mas apenas 13% dos empregos podem ser substituídos, com 27% sendo complementados por IA, resultando em um equilíbrio favorável entre criação e eliminação de empregos.",
+        "A adoção de AI está promovendo a criação de empregos em indústrias emergentes, como a inteligência artificial em saúde, educação e assistência social, onde a IA é usada para melhorar a eficiência e a qualidade dos serviços, mas não substitui completamente os profissionais humanos.",
+        "Estudos mostram que a integração de AI no processo de trabalho tem aumentado a produtividade, permitindo que os trabalhadores se especializem em tarefas mais criativas e estratégicas, gerando novas funções de trabalho que não existiam anteriormente, como especialistas em ética de IA e gerentes de integração de sistemas."
+      ],
+      "response_to_opponent": "Embora a pesquisa da PwC sugira que 40% das tarefas podem ser automatizadas, é importante notar que 13% dos empregos podem ser substituídos, enquanto 27% podem ser complementados. Além disso, a AI está criando empregos em áreas emergentes, como a saúde digital e a educação personalizada.",
+      "conclusion": "Portanto, a evidência mostra que a inteligência artificial não apenas complementa empregos repetitivos, mas também gera novas oportunidades em áreas de especialização e inovação, contrariando a afirmação de que ela elimina mais empregos do que cria."
+    },
+    {
+      "agent": "Debater A",
+      "round": 5,
+      "position": "favor",
+      "main_argument": "A inteligência artificial elimina mais empregos do que cria, pois a sua aplicação em tarefas repetitivas é mais rápida e eficiente, enquanto as novas funções de trabalho requerem habilidades especializadas que são limitadas.",
+      "supporting_points": [
+        "Um relatório da McKinsey em 2020 estimou que 400 milhões de trabalhadores em todo o mundo podem precisar mudar para novos tipos de trabalho ou aprimorar suas habilidades por causa da automação até 2030, indicando uma tendência de maior demanda por habilidades especializadas.",
+        "Um estudo da Accenture em 2021 mostrou que 70% das tarefas atualmente realizadas por trabalhadores seriam mais eficientes se realizadas por sistemas automatizados, enquanto apenas 30% das tarefas gerariam novos empregos, destacando a disparidade entre a eliminação e a criação de empregos.",
+        "A adoção de AI em setores como a construção civil e a logística está acelerando a substituição de empregos humanos por robôs e sistemas automatizados, com uma tendência crescente de empregos criados em áreas especializadas, mas limitadas em escala global."
+      ],
+      "response_to_opponent": "Embora a PwC tenha indicado que 27% dos empregos podem ser complementados por IA, a maioria dessas funções requer habilidades especializadas que são limitadas na população geral, limitando sua ampla aplicabilidade. Além disso, a maioria dos empregos criados pela automação são em áreas de alto valor, como inovação e liderança, que são menos propensas a serem substituídas por humanos.",
+      "conclusion": "Portanto, a evidência mostra que a IA elimina mais empregos do que cria, pois a sua aplicação em tarefas repetitivas é mais rápida e eficiente, enquanto as novas funções de trabalho requerem habilidades especializadas que são limitadas."
+    },
+    {
+      "agent": "Debater B",
+      "round": 5,
+      "position": "contra",
+      "main_argument": "A inteligência artificial não elimina mais empregos do que cria, pois complementa humanos em tarefas complexas e estratégicas, gerando novas oportunidades de trabalho.",
+      "supporting_points": [
+        "Um estudo da Deloitte em 2020 mostrou que 40% das tarefas atuais podem ser automatizadas, mas apenas 13% dos empregos podem ser substituídos, com 27% sendo complementados por IA, resultando em um equilíbrio favorável entre criação e eliminação de empregos.",
+        "A integração de AI no setor de saúde, por exemplo, está criando empregos de especialistas em inteligência artificial em saúde, que não existiam antes, permitindo que médicos se dediquem mais a tarefas estratégicas.",
+        "Pesquisas da Gartner indicam que até 2025, a adoção de IA criará 2.000.000 de novos empregos em áreas como análise de dados, engenharia de software e gerenciamento de dados, superando a projeção de 16% de empregos perdidos."
+      ],
+      "response_to_opponent": "Embora o relatório da McKinsey em 2020 sugira que 400 milhões de trabalhadores precisarão se adaptar, a maioria dessas tarefas podem ser complementadas por AI, gerando novas oportunidades de emprego. Além disso, estudos recentes da Deloitte e Gartner mostram uma tendência crescente de criação de empregos especializados, não eliminando empregos.",
+      "conclusion": "Portanto, a evidência indica que a inteligência artificial complementa humanos em tarefas complexas, criando mais empregos do que eliminando-os."
+    }
+  ],
+  "critiques": [
+    {
+      "target_agent": "Debater A",
+      "round": 1,
+      "issue_type": "weakness",
+      "quoted_text": "A adoção de AI em setores como a saúde, a educação e a assistência social está tendo um impacto significativo na redução de empregos, com a substituição de profissionais especializados por sistemas de IA e algoritmos.",
+      "explanation": "Esta afirmação é uma generalização indevida, pois não fornece evidências específicas sobre a substituição de profissionais especializados por sistemas de IA e algoritmos em todos esses setores. Além disso, não considera a possibilidade de que a AI possa complementar o trabalho humano nesses setores.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater A",
+      "round": 1,
+      "issue_type": "needs_evidence",
+      "quoted_text": "Uma pesquisa da World Economic Forum em 2020 estimou que, até 2025, 85 milhões de empregos globais podem ser substituídos por tecnologia, enquanto apenas 97 milhões podem ser criados, resultando em uma perda líquida de empregos.",
+      "explanation": "Esta afirmação carece de uma referência à pesquisa específica e não fornece detalhes sobre a metodologia utilizada para chegar a esses números. É necessário verificar a fonte e a precisão dessas estimativas.",
+      "severity": "high"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 1,
+      "issue_type": "weakness",
+      "quoted_text": "A adoção de IA em setores como a saúde, a educação e a assistência social está tendo um impacto significativo na criação de novos empregos, com a necessidade de profissionais especializados em IA e algoritmos.",
+      "explanation": "Esta afirmação é uma generalização indevida, pois não fornece evidências específicas sobre a criação de novos empregos em todos esses setores. Além disso, não considera a possibilidade de que a AI possa substituir profissionais especializados nesses setores.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 1,
+      "issue_type": "needs_evidence",
+      "quoted_text": "Um estudo da Gartner prevê que, até 2025, a adoção de IA criará 2.000.000 de novos empregos em áreas como análise de dados, engenharia de software e gerenciamento de dados.",
+      "explanation": "Esta afirmação carece de uma referência à pesquisa específica e não fornece detalhes sobre a metodologia utilizada para chegar a essas estimativas. É necessário verificar a fonte e a precisão dessas projeções.",
+      "severity": "high"
+    },
+    {
+      "target_agent": "Debater A",
+      "round": 2,
+      "issue_type": "weakness",
+      "quoted_text": "Embora seja verdade que a IA criará novos empregos, a maioria desses empregos requer habilidades especializadas que não são amplamente acessíveis.",
+      "explanation": "Esta afirmação é uma generalização indevida, pois não fornece evidências concretas sobre a disponibilidade ou falta de habilidades especializadas. Além disso, não considera a possibilidade de novas oportunidades de treinamento e educação para a população geral.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 2,
+      "issue_type": "needs_evidence",
+      "quoted_text": "Um relatório da McKinsey em 2020 estima que 80% dos empregos criados por AI serão em áreas de alto valor, como inovação, criatividade e liderança, que não são facilmente automatizáveis.",
+      "explanation": "Esta afirmação carece de evidências concretas para apoiar a estimativa de 80% dos empregos criados por AI. Não há referências diretas a estudos ou dados que confirmem essa proporção.",
+      "severity": "high"
+    },
+    {
+      "target_agent": "Debater A",
+      "round": 2,
+      "issue_type": "weakness",
+      "quoted_text": "A maioria dos empregos criados por AI requer habilidades especializadas, o que limita sua disponibilidade e ampla aplicabilidade, enquanto tarefas mais criativas e estratégicas são frequentemente menos ameaçadas pela automação, mantendo a disparidade entre os empregos criados e eliminados.",
+      "explanation": "Esta afirmação é uma generalização que não considera a diversidade de habilidades e empregos criados pela AI. Não há evidências que comprovem que a maioria dos empregos criados requer habilidades especializadas.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 2,
+      "issue_type": "weakness",
+      "quoted_text": "A adoção de AI está promovendo a criação de empregos em indústrias emergentes, como a saúde digital e a educação personalizada, onde a IA é usada para melhorar a eficiência e a qualidade dos serviços, mas não substitui completamente os profissionais humanos.",
+      "explanation": "Esta afirmação é uma generalização que não fornece evidências concretas sobre a criação de empregos em indústrias emergentes. Além disso, não considera a possibilidade de que a AI possa substituir completamente os profissionais humanos em algumas dessas áreas.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater A",
+      "round": 3,
+      "issue_type": "needs_evidence",
+      "quoted_text": "Um estudo da Forrester Research em 2020 previu que, até 2025, 16% dos empregos globais podem ser substituídos pela IA, enquanto apenas 9% podem ser criados, resultando em uma perda líquida de 7% de empregos.",
+      "explanation": "O estudo mencionado não fornece detalhes sobre a natureza desses empregos criados e eliminados, o que limita a validade da afirmação de que a IA elimina mais empregos do que cria.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater A",
+      "round": 3,
+      "issue_type": "weakness",
+      "quoted_text": "A maioria desses empregos requer habilidades especializadas, limitando sua disponibilidade para a população geral.",
+      "explanation": "Esta afirmação é uma generalização indevida, pois não considera a diversidade de habilidades e oportunidades que a AI pode criar, limitando a argumentação do Debater A.",
+      "severity": "low"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 3,
+      "issue_type": "weakness",
+      "quoted_text": "Embora o estudo da McKinsey mencionado pelo meu adversário sugira que 80% dos empregos criados sejam de alto valor, essa análise não considera a natureza especializada e limitada desses empregos, que são menos acessíveis à maioria da população.",
+      "explanation": "Esta resposta evasiva não aborda diretamente o argumento do Debater A sobre a eficiência da IA em tarefas repetitivas, desviando do tema central.",
+      "severity": "low"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 3,
+      "issue_type": "needs_evidence",
+      "quoted_text": "Um relatório da McKinsey em 2020 estima que 80% dos empregos criados por AI serão em áreas de alto valor, como inovação, criatividade e liderança, que não são facilmente automatizáveis.",
+      "explanation": "A afirmação sobre a natureza dos empregos criados pela AI carece de evidências concretas para suportar essa afirmação, limitando a credibilidade do argumento do Debater B.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater A",
+      "round": 4,
+      "issue_type": "weakness",
+      "quoted_text": "Portanto, a evidência mostra que a IA elimina mais empregos do que cria, devido à sua aplicação em tarefas repetitivas e a limitada capacidade de replicar empregos criativos e de alto nível.",
+      "explanation": "A afirmação de que a IA elimina mais empregos do que cria é uma generalização indevida, pois não considera a diversidade de impactos da IA em diferentes setores e tipos de emprego.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 4,
+      "issue_type": "needs_evidence",
+      "quoted_text": "Um estudo da PwC em 2021 indica que 40% das tarefas atuais podem ser automatizadas, mas apenas 13% dos empregos podem ser substituídos, com 27% sendo complementados por IA, resultando em um equilíbrio favorável entre criação e eliminação de empregos.",
+      "explanation": "A afirmação de que 13% dos empregos podem ser substituídos e 27% complementados carece de uma referência concreta ou estudo específico para suportar essa afirmação.",
+      "severity": "high"
+    },
+    {
+      "target_agent": "Debater A",
+      "round": 5,
+      "issue_type": "weakness",
+      "quoted_text": "Resposta ao adversário: Embora a PwC tenha indicado que 27% dos empregos podem ser complementados por IA, a maioria dessas funções requer habilidades especializadas que são limitadas na população geral, limitando sua ampla aplicabilidade.",
+      "explanation": "Esta resposta evasiva não aborda diretamente a argumentação do Debater B, que enfatiza a criação de novos empregos especializados.",
+      "severity": "medium"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 5,
+      "issue_type": "needs_evidence",
+      "quoted_text": "Resposta ao adversário: Embora o relatório da McKinsey em 2020 sugira que 400 milhões de trabalhadores precisarão se adaptar, a maioria dessas tarefas podem ser complementadas por AI, gerando novas oportunidades de emprego.",
+      "explanation": "Esta afirmação carece de evidências concretas para apoiar a afirmação de que a maioria das tarefas complementadas por AI geram novas oportunidades de emprego.",
+      "severity": "high"
+    },
+    {
+      "target_agent": "Debater A",
+      "round": 5,
+      "issue_type": "needs_evidence",
+      "quoted_text": "Resposta ao adversário: Embora o relatório da McKinsey em 2020 sugira que 400 milhões de trabalhadores precisarão se adaptar, a maioria dessas tarefas podem ser complementadas por AI, gerando novas oportunidades de emprego.",
+      "explanation": "Esta afirmação carece de evidências concretas para apoiar a afirmação de que a maioria das tarefas complementadas por AI geram novas oportunidades de emprego.",
+      "severity": "high"
+    },
+    {
+      "target_agent": "Debater B",
+      "round": 5,
+      "issue_type": "weakness",
+      "quoted_text": "Conclusão: Portanto, a evidência indica que a inteligência artificial complementa humanos em tarefas complexas, criando mais empregos do que eliminando-os.",
+      "explanation": "Esta conclusão é baseada em uma generalização indevida, pois a evidência apresentada não é suficiente para provar que a IA cria mais empregos do que elimina.",
+      "severity": "medium"
+    }
+  ],
+  "evaluation": {
+    "scores": {
+      "Debater A": {
+        "clarity": 4,
+        "coherence": 3,
+        "relevance": 4,
+        "responsiveness": 3,
+        "support": 3
+      },
+      "Debater B": {
+        "clarity": 4,
+        "coherence": 2,
+        "relevance": 4,
+        "responsiveness": 3,
+        "support": 2
+      }
+    },
+    "score_justifications": {
+      "Debater A": "O Debater A apresentou argumentos claros e relevantes, mas teve dificuldade em manter a coerência entre as rondas e apresentou pouca evidência para apoiar suas afirmações.",
+      "Debater B": "O Debater B teve uma boa clareza e relevância, mas apresentou argumentos evasivos e careceu de suporte concreto para suas afirmações, comprometendo a coerência."
+    },
+    "strongest_arguments": {
+      "Debater A": [
+        "A maioria desses empregos requer habilidades especializadas, limitando sua disponibilidade para a população geral.",
+        "Portanto, a evidência mostra que a IA elimina mais empregos do que cria, devido à sua aplicação em tarefas repetitivas e a limitada capacidade de replicar empregos criativos e de alto nível."
+      ],
+      "Debater B": [
+        "Um relatório da McKinsey em 2020 estima que 80% dos empregos criados por AI serão em áreas de alto valor, como inovação, criatividade e liderança, que não são facilmente automatizáveis.",
+        "Um estudo da PwC em 2021 indica que 40% das tarefas atuais podem ser automatizadas, mas apenas 13% dos empregos podem ser substituídos, com 27% sendo complementados por IA, resultando em um equilíbrio favorável entre criação e eliminação de empregos."
+      ]
+    },
+    "weaknesses": [
+      "repetição de exemplos entre rondas",
+      "afirmações sem suporte concreto",
+      "resposta evasiva ao adversário"
+    ],
+    "contradictions": [
+      "Resposta evasiva ao adversário: Embora o relatório da McKinsey em 2020 sugira que 400 milhões de trabalhadores precisarão se adaptar, a maioria dessas tarefas podem ser complementadas por AI, gerando novas oportunidades de emprego."
+    ],
+    "points_of_agreement": [
+      "Ambos concordam que a IA tem impacto significativo no mercado de trabalho, criando e eliminando empregos."
+    ],
+    "points_of_disagreement": [
+      "A maioria dos empregos criados pela IA são de alto valor vs. A maioria dos empregos criados pela IA requer habilidades especializadas limitadas."
+    ],
+    "verdict": "Debater A",
+    "justification": "O Debater A apresentou argumentos mais consistentes e relevantes, apesar de algumas fragilidades. O Debater B teve uma boa clareza e relevância, mas sua falta de suporte concreto e respostas evasivas comprometeram sua performance geral.",
+    "confidence": "medium",
+    "confidence_explanation": "A confiança é moderada devido à presença de fragilidades em ambos os argumentos, mas o Debater A teve uma performance mais consistente em termos de clareza, relevância e coerência."
+  },
+  "semantic_analysis": {
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "repetition_threshold": 0.82,
+    "global_diversity": 0.0368,
+    "agent_stats": {
+      "Debater A": {
+        "diversity_score": 0.0281,
+        "avg_consecutive_similarity": 0.9754,
+        "avg_opponent_alignment": 0.8421,
+        "repetition_count": 5
+      },
+      "Debater B": {
+        "diversity_score": 0.0319,
+        "avg_consecutive_similarity": 0.9809,
+        "avg_opponent_alignment": 0.7603,
+        "repetition_count": 5
+      }
+    },
+    "repetitions": [
+      {
+        "agent": "Debater A",
+        "round_a": 0,
+        "round_b": 1,
+        "similarity": 0.9708
+      },
+      {
+        "agent": "Debater A",
+        "round_a": 1,
+        "round_b": 2,
+        "similarity": 0.9631
+      },
+      {
+        "agent": "Debater A",
+        "round_a": 2,
+        "round_b": 3,
+        "similarity": 0.9792
+      },
+      {
+        "agent": "Debater A",
+        "round_a": 3,
+        "round_b": 4,
+        "similarity": 0.9848
+      },
+      {
+        "agent": "Debater A",
+        "round_a": 4,
+        "round_b": 5,
+        "similarity": 0.9791
+      },
+      {
+        "agent": "Debater B",
+        "round_a": 0,
+        "round_b": 1,
+        "similarity": 0.9791
+      },
+      {
+        "agent": "Debater B",
+        "round_a": 1,
+        "round_b": 2,
+        "similarity": 0.9773
+      },
+      {
+        "agent": "Debater B",
+        "round_a": 2,
+        "round_b": 3,
+        "similarity": 0.9969
+      },
+      {
+        "agent": "Debater B",
+        "round_a": 3,
+        "round_b": 4,
+        "similarity": 0.9686
+      },
+      {
+        "agent": "Debater B",
+        "round_a": 4,
+        "round_b": 5,
+        "similarity": 0.9825
+      }
+    ]
+  },
+  "metrics": {
+    "duration_seconds": 448.71,
+    "llm_calls": 18
+  }
+}

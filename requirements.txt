@@ -4,5 +4,6 @@ pydantic-settings
 requests
 pytest
 streamlit
-sentence-transformers 
+sentence-transformers
 scikit-learn
+numpy

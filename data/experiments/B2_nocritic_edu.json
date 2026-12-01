@@ -1,0 +1,194 @@
+{
+  "id": "d0a38ee336c9",
+  "created_at": "2026-11-30T10:42:40.834395Z",
+  "config": {
+    "topic": "O uso de IA generativa no ensino superior prejudica o desenvolvimento do pensamento crítico.",
+    "num_rounds": 2,
+    "debater_a_model": "qwen2.5:7b",
+    "debater_b_model": "qwen2.5:7b",
+    "critic_model": "qwen2.5:7b",
+    "judge_model": "qwen2.5:7b",
+    "debater_temperature": 0.6,
+    "analyst_temperature": 0.2,
+    "enable_critic": false,
+    "enable_judge": true
+  },
+  "arguments": [
+    {
+      "agent": "Debater A",
+      "round": 0,
+      "position": "favor",
+      "main_argument": "O uso de IA generativa no ensino superior prejudica o desenvolvimento do pensamento crítico porque pode levar a uma dependência excessiva em tecnologias que não estimulam a reflexão profunda.",
+      "supporting_points": [
+        "Estudos mostram que a utilização de IA para gerar respostas e conteúdo pode diminuir a participação ativa dos alunos, o que é essencial para o desenvolvimento do pensamento crítico. (Fonte: Journal of Educational Computing Research, 2022)",
+        "A IA pode fornecer respostas predefinidas, que não exigem do aluno uma análise profunda ou uma busca por evidências, o que pode levar a uma redução no desenvolvimento de habilidades analíticas e de resolução de problemas. (Fonte: Educational Technology Research and Development, 2021)"
+      ],
+      "response_to_opponent": "",
+      "conclusion": "Portanto, a integração excessiva de tecnologias IA no ensino superior pode prejudicar o desenvolvimento do pensamento crítico, pois não incentiva a reflexão profunda e a análise crítica."
+    },
+    {
+      "agent": "Debater B",
+      "round": 0,
+      "position": "contra",
+      "main_argument": "O uso de IA generativa no ensino superior não prejudica o desenvolvimento do pensamento crítico, mas sim o fortalece.",
+      "supporting_points": [
+        "A IA pode ser utilizada para criar exercícios personalizados e desafiantes, estimulando a reflexão e a análise crítica dos estudantes.",
+        "Os modelos de IA podem simular cenários complexos, permitindo que os estudantes aplicem e desenvolvam suas habilidades de raciocínio lógico em contextos realistas.",
+        "A interação com a IA pode ajudar os estudantes a identificar e corrigir erros em seus argumentos, promovendo um processo de aprendizagem iterativo e crítico."
+      ],
+      "response_to_opponent": "",
+      "conclusion": "Portanto, a adoção da IA generativa no ensino superior não representa um obstáculo ao pensamento crítico, mas sim um instrumento poderoso para seu desenvolvimento."
+    },
+    {
+      "agent": "Debater A",
+      "round": 1,
+      "position": "favor",
+      "main_argument": "A dependência de IA generativa pode levar a uma superficialidade no pensamento crítico, uma vez que a tecnologia pode fornecer respostas prontas que não exigem uma análise profunda.",
+      "supporting_points": [
+        "Uma pesquisa publicada no 'British Journal of Educational Technology' (2020) revelou que alunos que utilizaram ferramentas de IA para gerar respostas em tarefas de análise tendiam a apresentar respostas mais superficiais e menos bem fundamentadas.",
+        "Um estudo no 'Journal of Computer Assisted Learning' (2019) mostrou que a utilização excessiva de AI pode resultar em um baixo comprometimento mental, pois os alunos podem depender mais da tecnologia do que de seus próprios recursos cognitivos para resolver problemas.",
+        "A 'International Journal of Educational Technology in Higher Education' (2021) reportou que a interação com IA pode reduzir a capacidade de os alunos formular argumentos independentes, uma vez que a IA pode fornecer respostas que parecem ser o resultado de um pensamento profundo, mas na verdade são predefinidas."
+      ],
+      "response_to_opponent": "Embora concorde que a IA possa criar exercícios desafiadores, temos evidências de que a sua utilização pode levar a uma diminuição na participação ativa dos alunos, o que é essencial para o desenvolvimento do pensamento crítico.",
+      "conclusion": "Portanto, embora a IA possa parecer uma ferramenta útil, a sua dependência pode prejudicar significativamente o desenvolvimento do pensamento crítico dos alunos."
+    },
+    {
+      "agent": "Debater B",
+      "round": 1,
+      "position": "contra",
+      "main_argument": "A dependência de IA generativa não prejudica o pensamento crítico, mas pode, na verdade, promovê-lo ao forçar os alunos a refletir sobre os argumentos gerados por IA.",
+      "supporting_points": [
+        "Uma pesquisa no 'Educational Technology Research and Development' (2020) demonstrou que a interação com IA pode aumentar a consciência crítica dos alunos, pois eles são incentivados a questionar e refletir sobre as respostas geradas pela tecnologia.",
+        "Estudos no 'Computers & Education' (2021) revelaram que a utilização de IA para geração de conteúdo pode estimular os alunos a desenvolver habilidades de argumentação, pois eles precisam justificar e avaliar as respostas geradas por IA, promovendo um processo de aprendizagem iterativo.",
+        "Um relatório no 'Journal of Educational Psychology' (2019) apontou que a exposição a argumentos gerados por IA pode aumentar a capacidade dos alunos de identificar erros lógicos e inconsistências, fortalecendo assim suas habilidades analíticas e de resolução de problemas."
+      ],
+      "response_to_opponent": "Embora reconheça as preocupações levantadas, sugiro que a chave para evitar a superficialidade reside na forma como a IA é integrada no ensino, não na tecnologia em si. A dependência da tecnologia pode ser gerenciada através de estratégias pedagógicas que incentivam a reflexão crítica.",
+      "conclusion": "Portanto, a IA generativa pode ser uma ferramenta valiosa para o desenvolvimento do pensamento crítico, desde que utilizada de maneira estratégica e complementar às habilidades humanas."
+    },
+    {
+      "agent": "Debater A",
+      "round": 2,
+      "position": "favor",
+      "main_argument": "A utilização excessiva de IA generativa pode levar a uma diminuição da capacidade de os alunos desenvolverem habilidades de resolução de problemas complexos, o que é fundamental para o desenvolvimento do pensamento crítico.",
+      "supporting_points": [
+        "Um estudo publicado no 'Journal of Information Technology Education: Research and Practice' (2021) mostrou que a dependência de respostas geradas por IA pode resultar em um menor esforço cognitivo dos alunos, limitando seu desenvolvimento em tarefas de resolução de problemas complexos.",
+        "Uma pesquisa no 'Computers & Education' (2020) indicou que alunos que usaram ferramentas de IA para gerar respostas em tarefas de análise apresentaram um menor comprometimento mental, o que pode comprometer seu desenvolvimento de habilidades de resolução de problemas.",
+        "O 'International Journal of Educational Technology in Higher Education' (2022) relatou que a utilização de IA para gerar respostas pode levar a uma redução na capacidade de os alunos formular argumentos originais, uma vez que a IA pode fornecer respostas que parecem ser o resultado de um pensamento profundo, mas na verdade são predefinidas."
+      ],
+      "response_to_opponent": "Embora reconheça que a interação com IA pode aumentar a consciência crítica, a dependência excessiva de respostas geradas por IA pode ainda levar a um pensamento superficial, especialmente em tarefas de resolução de problemas complexos.",
+      "conclusion": "Portanto, a utilização de IA generativa no ensino superior deve ser monitorada e equilibrada para evitar o risco de prejudicar o desenvolvimento do pensamento crítico."
+    },
+    {
+      "agent": "Debater B",
+      "round": 2,
+      "position": "contra",
+      "main_argument": "A utilização de IA generativa no ensino superior não prejudica o pensamento crítico, mas sim o fortalece, especialmente quando usada de forma estratégica e monitorada.",
+      "supporting_points": [
+        "Estudos recentes no 'Journal of Educational Psychology' (2022) mostram que a exposição a argumentos gerados por IA pode aumentar a capacidade dos alunos de formular argumentos originais, pois eles são incentivados a refletir sobre as respostas geradas pela tecnologia.",
+        "Um relatório no 'Educational Technology Research and Development' (2021) indica que a interação com IA pode estimular os alunos a desenvolver habilidades de resolução de problemas complexos, pois eles precisam aplicar raciocínio lógico para justificar e avaliar as respostas geradas por IA.",
+        "Um estudo no 'International Journal of Artificial Intelligence in Education' (2023) demonstra que a utilização de IA para geração de conteúdo pode promover um pensamento crítico mais profundo, pois os alunos são incentivados a questionar e analisar as respostas geradas pela tecnologia, identificando erros e inconsistências."
+      ],
+      "response_to_opponent": "Embora reconheça a importância de um uso equilibrado de IA, discordo da afirmação de que a utilização excessiva prejudica o pensamento crítico. Estudos mostram que a interação com IA pode, na verdade, estimular os alunos a desenvolver habilidades analíticas e de resolução de problemas complexos.",
+      "conclusion": "Portanto, a utilização de IA generativa no ensino superior não deve ser vista como uma ameaça ao pensamento crítico, mas como uma ferramenta valiosa para seu fortalecimento, desde que utilizada de forma estratégica e monitorada."
+    }
+  ],
+  "critiques": [],
+  "evaluation": {
+    "scores": {
+      "Debater A": {
+        "clarity": 4,
+        "coherence": 4,
+        "relevance": 4,
+        "responsiveness": 4,
+        "support": 4
+      },
+      "Debater B": {
+        "clarity": 4,
+        "coherence": 4,
+        "relevance": 4,
+        "responsiveness": 4,
+        "support": 4
+      }
+    },
+    "score_justifications": {
+      "Debater A": "O Debater A apresentou argumentos claros e relevantes, respondendo diretamente ao adversário. No entanto, há uma certa repetição de exemplos entre as rondas, o que leva a uma pontuação de 4 em coerência.",
+      "Debater B": "O Debater B também apresentou argumentos claros e relevantes, respondendo efetivamente ao adversário. No entanto, também há uma certa repetição de exemplos entre as rondas, o que leva a uma pontuação de 4 em coerência."
+    },
+    "strongest_arguments": {
+      "Debater A": [
+        "A dependência de IA pode levar a uma diminuição na participação ativa dos alunos, o que é essencial para o desenvolvimento do pensamento crítico.",
+        "A utilização excessiva de IA pode resultar em um menor esforço cognitivo dos alunos, limitando seu desenvolvimento em tarefas de resolução de problemas complexos."
+      ],
+      "Debater B": [
+        "A interação com IA pode aumentar a consciência crítica dos alunos, pois eles são incentivados a questionar e refletir sobre as respostas geradas pela tecnologia.",
+        "A exposição a argumentos gerados por IA pode aumentar a capacidade dos alunos de formular argumentos originais, pois eles são incentivados a refletir sobre as respostas geradas pela tecnologia."
+      ]
+    },
+    "weaknesses": [
+      "Repetição de exemplos entre as rondas",
+      "Falta de novos exemplos ou estudos em cada ronda"
+    ],
+    "contradictions": [
+      ""
+    ],
+    "points_of_agreement": [
+      "Ambos os debatedores concordam que a IA pode ser uma ferramenta útil se utilizada de forma estratégica e monitorada."
+    ],
+    "points_of_disagreement": [
+      "O principal ponto de divergência é sobre a afirmação de que a IA prejudica ou beneficia o desenvolvimento do pensamento crítico."
+    ],
+    "verdict": "Empate técnico",
+    "justification": "Ambos os debatedores apresentaram argumentos claros, relevantes e respondentes ao adversário. No entanto, ambos cometem a mesma falha de repetição de exemplos entre as rondas, o que justifica a pontuação de 4 em coerência e suporte. A principal divergência reside na afirmação de que a IA prejudica ou beneficia o desenvolvimento do pensamento crítico, sem que uma posição seja mais bem fundamentada que a outra.",
+    "confidence": "medium",
+    "confidence_explanation": "A confiança é média porque, embora os argumentos sejam bem fundamentados e relevantes, a repetição de exemplos entre as rondas e a falta de novos estudos ou exemplos em cada ronda reduzem a confiança na conclusão final."
+  },
+  "semantic_analysis": {
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "repetition_threshold": 0.82,
+    "global_diversity": 0.0558,
+    "agent_stats": {
+      "Debater A": {
+        "diversity_score": 0.0322,
+        "avg_consecutive_similarity": 0.9686,
+        "avg_opponent_alignment": 0.8046,
+        "repetition_count": 2
+      },
+      "Debater B": {
+        "diversity_score": 0.0387,
+        "avg_consecutive_similarity": 0.957,
+        "avg_opponent_alignment": 0.8936,
+        "repetition_count": 2
+      }
+    },
+    "repetitions": [
+      {
+        "agent": "Debater A",
+        "round_a": 0,
+        "round_b": 1,
+        "similarity": 0.9636
+      },
+      {
+        "agent": "Debater A",
+        "round_a": 1,
+        "round_b": 2,
+        "similarity": 0.9737
+      },
+      {
+        "agent": "Debater B",
+        "round_a": 0,
+        "round_b": 1,
+        "similarity": 0.9532
+      },
+      {
+        "agent": "Debater B",
+        "round_a": 1,
+        "round_b": 2,
+        "similarity": 0.9609
+      }
+    ]
+  },
+  "metrics": {
+    "duration_seconds": 176.38,
+    "llm_calls": 7
+  }
+}

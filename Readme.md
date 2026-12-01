@@ -96,7 +96,6 @@ ollama pull llama3.1:8b
 python -m venv venv
 source venv/bin/activate  # Em Windows: venv\Scripts\activate
 pip install -r requirements.txt
-pip install sentence-transformers scikit-learn
 ```
 
 ---
@@ -106,7 +105,7 @@ pip install sentence-transformers scikit-learn
 ### Interface Web (Streamlit)
 
 ```bash
-streamlit run main.py
+streamlit run app/ui/streamlit_app.py
 ```
 
 ### Testes Unitários
